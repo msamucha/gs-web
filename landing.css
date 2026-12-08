@@ -793,7 +793,7 @@
 .lp-bill__sum dt { font-weight: 500; }
 .lp-bill__sum dd { font-size: 3.8rem; line-height: 4.2rem; letter-spacing: -0.13rem; }
 .lp-bill__note { margin-top: 0.6rem; font-size: 1.6rem; line-height: 2.3rem; color: var(--lp-soft); }
-.lp-free { position: absolute; z-index: 2; top: 63rem; left: 24rem; display: flex; align-items: center; gap: 1.8rem; width: 42rem; padding: 2rem 2.6rem 2rem 2rem; border-radius: 2.4rem; background: var(--white); box-shadow: var(--lp-shadow-near); transition: transform 0.25s var(--ease-out); }
+.lp-free { position: absolute; z-index: 2; top: 66.4rem; left: 29rem; display: flex; align-items: center; gap: 1.8rem; width: 42rem; padding: 2rem 2.6rem 2rem 2rem; border-radius: 2.4rem; background: var(--white); box-shadow: var(--lp-shadow-near); transition: transform 0.25s var(--ease-out); }
 .lp-free:hover { transform: translateY(-0.2rem); }
 .lp-free img { flex: 0 0 auto; width: 6rem; height: 6rem; border-radius: 1.4rem; }
 .lp-free__text { display: flex; flex-direction: column; min-width: 0; font-size: 1.6rem; line-height: 2.2rem; color: var(--lp-soft); }
@@ -801,6 +801,22 @@
 .lp-free__n { margin-left: auto; font-weight: 500; font-size: 3.6rem; letter-spacing: -0.12rem; white-space: nowrap; color: var(--lp-deep); }
 .js .lp-bill { animation: lpLand 0.7s var(--ease-out) 0.7s both; }
 .js .lp-free { animation: lpLand 0.7s var(--ease-out) 1s both; }
+
+/* hero, new guides: a photo, and three short notes that answer the headline */
+.lp-stage--notes { height: 78rem; }
+.lp-photo--wide { top: 0; left: 14rem; width: 52rem; height: 66rem; }
+.lp-photo img.lp-pos--tee { object-position: 44% 50%; }
+.lp-note { position: absolute; z-index: 2; left: 0; width: 35rem; padding: 2.2rem 2.6rem 2.4rem; border-radius: 2.2rem; background: var(--white); box-shadow: var(--lp-shadow-near); }
+.lp-note__k { font-weight: 500; font-size: 1.6rem; line-height: 2.2rem; letter-spacing: -0.01rem; color: var(--lp-deep); }
+.lp-note__t { margin-top: 0.5rem; font-weight: 500; font-size: 2.2rem; line-height: 2.8rem; letter-spacing: -0.04rem; color: var(--black); text-wrap: balance; }
+.lp-note--1 { top: -3rem; }
+.lp-note--2 { top: 9.2rem; left: 4rem; }
+.lp-note--3 { top: 59rem; left: 27rem; width: 37rem; }
+.js .lp-note--1 { animation: lpLand 0.7s var(--ease-out) 0.7s both; }
+.js .lp-note--2 { animation: lpLand 0.7s var(--ease-out) 0.95s both; }
+.js .lp-note--3 { animation: lpLand 0.7s var(--ease-out) 1.2s both; }
+/* an app stage used further down a page, beside a text */
+.lp-moment__visual.lp-stage { flex: 0 0 64rem; }
 
 /* ════════════════════ TABLET & DOWN : one column ════════════════════ */
 @media (max-width: 1024px) {
@@ -859,6 +875,9 @@
   .lp-quote { margin-top: 13rem; }
   .lp-prose { flex: 0 0 auto; width: 100%; }
   .lp-stage--cost { height: 80rem; }
+
+  .lp-photo--wide { left: 12rem; }
+  .lp-moment__visual.lp-stage { flex: 0 0 auto; }
   .lp-photo--cost { left: 18rem; }
 }
 
@@ -1096,6 +1115,15 @@
   .lp-free__text { font-size: 1.3rem; line-height: 1.8rem; }
   .lp-free__text strong { font-size: 1.7rem; line-height: 2.1rem; }
   .lp-free__n { font-size: 2.6rem; }
+
+  .lp-stage--notes { height: 61rem; }
+  .lp-photo--wide { top: 0; left: 0; right: 0; width: auto; height: 34rem; border-radius: 2.2rem; }
+  .lp-note { width: 25rem; padding: 1.6rem 1.8rem 1.7rem; border-radius: 1.8rem; }
+  .lp-note__k { font-size: 1.35rem; line-height: 1.8rem; }
+  .lp-note__t { margin-top: 0.3rem; font-size: 1.7rem; line-height: 2.2rem; letter-spacing: -0.02rem; }
+  .lp-note--1 { top: 30.4rem; }
+  .lp-note--2 { top: 40.4rem; left: 2.4rem; }
+  .lp-note--3 { top: 50.4rem; left: auto; right: 0; width: 27rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1106,7 +1134,7 @@
   .js .lp-scan__cam, .js .lp-scan__grid,
   .js .lp-udv__curve, .js .lp-udv__round, .js .lp-udv__rank, .js .lp-udv__nums,
   .js .lp-in__rows, .js .lp-in__post, .js .lp-d2__phone, .js .lp-d2__share, .js .lp-d2__hcp { animation: none; }
-  .js .lp-stakes, .js .lp-stake__post, .js .lp-bill, .js .lp-free { animation: none; }
+  .js .lp-stakes, .js .lp-stake__post, .js .lp-bill, .js .lp-free, .js .lp-note { animation: none; }
   .lp-free { transition: none; }
   .lp-film__v { display: none; }
   .lp-cam__phone *, .lp-cam__scene { animation: none !important; }
