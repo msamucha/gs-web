@@ -12,7 +12,7 @@ Golfsocial er gratis at spille med vennerne: live score, spilleformerne, grupper
 - [Scan dit scorekort](https://golfsocial.club/scan-dit-scorekort): tag et billede af scorekortet, så udfylder appen slagene. Virker på danske baner og på baner i udlandet.
 - [Se dine runder og din udvikling](https://golfsocial.club/se-dine-runder-og-din-udvikling): handicappet runde for runde, og mål dig mod vennerne.
 - [Følg dine venners golfrunder](https://golfsocial.club/foelg-dine-venners-golfrunder): et feed med vennernes runder, kommentarer og grupper.
-- [Sådan finder du en golfmakker](https://golfsocial.club/find-en-golfmakker): mentor, begynderturneringer, klubber i klubben, ledige starttider, makkerbørs, Facebook-grupper og Makker Cup.
+- [Sådan finder du en golfmakker](https://golfsocial.club/find-en-golfmakker): mentor, begynderturneringer, klubber i klubben, ledige starttider, makkerbørs, Facebook-grupper, Makker Cup og Golfsocial.
 
 ## Guides om golf
 

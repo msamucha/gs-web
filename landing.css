@@ -763,6 +763,8 @@
 .lp-rule--deep .lp-rule__fig { color: var(--white); }
 .lp-rule--deep .lp-rule__fig small { color: rgba(255, 255, 255, 0.66); }
 .lp-rule--deep .lp-rule__p { color: rgba(255, 255, 255, 0.86); }
+.lp-rule--deep .lp-rule__p a { color: var(--white); }
+.lp-rule--deep .lp-rule__n { color: rgba(255, 255, 255, 0.66); }
 .lp-rule--price.lp-rule--deep .lp-rule__body { display: block; max-width: 86rem; }
 
 /* the one line to remember, set large */
