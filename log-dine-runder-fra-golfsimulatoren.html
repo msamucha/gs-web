@@ -82,7 +82,8 @@
       {"@type": "Question", "name": "Kan mine venner fra båsen få runden?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Vælg vennen bag hvert navn på skærmen, så ligger runden klar til dem. De skal ikke selv tage et billede."}},
       {"@type": "Question", "name": "Hvad hvis mit navn er klippet på skærmen?", "acceptedAnswer": {"@type": "Answer", "text": "Det gør ikke noget. Du trykker selv på din række, og du vælger selv vennen bag de andre navne."}},
       {"@type": "Question", "name": "Tæller en indendørs runde til mit DGU-handicap?", "acceptedAnswer": {"@type": "Answer", "text": "Nej. En runde fra simulatoren tæller ikke til dit DGU-handicap, og den skal ikke godkendes af en markør."}},
-      {"@type": "Question", "name": "Kommer indendørs runder med i min udvikling?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, for sig selv. De står i feedet og på din profil som indendørs, og i din udvikling holdes de adskilt fra dine runder udendørs."}},
+      {"@type": "Question", "name": "Kommer indendørs runder med i min udvikling?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, for sig selv. Indendørs har sin egen side under Udvikling med dine runder fra simulatoren, og fra tre runder grafen over dit indendørs HCP. Dine runder udendørs blandes ikke ind."}},
+      {"@type": "Question", "name": "Kan vennerne kommentere min indendørs runde?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Runden kommer i feedet som dine andre runder, og vennerne kan give en reaktion og skrive en kommentar."}},
       {"@type": "Question", "name": "Kan vennerne se, hvor vi spillede?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Centret står som sted, og banen fra simulatoren står på opslaget."}},
       {"@type": "Question", "name": "Hvad koster det?", "acceptedAnswer": {"@type": "Answer", "text": "Golfsocial er gratis at spille med vennerne: live score, spilleformerne, grupperne og feedet."}},
       {"@type": "Question", "name": "Hvor mange bruger Golfsocial?", "acceptedAnswer": {"@type": "Answer", "text": "Omkring 600 golfere har logget næsten 800 runder i Golfsocial (november 2026)."}}
@@ -93,7 +94,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" />
   <link rel="stylesheet" href="styles.css?v=27-11d" />
-  <link rel="stylesheet" href="landing.css?v=7" />
+  <link rel="stylesheet" href="landing.css?v=11" />
 </head>
 <body>
 
@@ -233,7 +234,36 @@
     </div>
   </section>
 
-  <!-- ════════════════════ 6 · THE FACTS : one per line ════════════════════ -->
+  <!-- ════════════════════ 6 · YOUR INDOOR DEVELOPMENT : in the white ════════════════════ -->
+  <section class="lp-moment lp-moment--flip">
+    <div class="lp-moment__text">
+      <h2 class="lp-moment__title" data-da="Se din indendørs udvikling" data-en="See your indoor development">Se din indendørs udvikling</h2>
+      <p class="lp-moment__p" data-da="Indendørs har sin egen side under Udvikling. Fra tre runder ser du grafen over dit indendørs HCP, og under den står dine runder fra simulatoren. Dine runder udendørs blandes ikke ind." data-en="Indoor has its own page under Development. From three rounds you see the graph of your indoor HCP, with your simulator rounds below it. Your outdoor rounds are kept out of it.">Indendørs har sin egen side under Udvikling. Fra tre runder ser du grafen over dit indendørs HCP, og under den står dine runder fra simulatoren. Dine runder udendørs blandes ikke ind.</p>
+    </div>
+    <div class="lp-moment__visual lp-moment__visual--inudv">
+      <figure class="lp-float lp-float--near lp-inudv__curve">
+          <span class="lp-float__in"><img loading="lazy" decoding="async" src="images/lp-in-udv-kurve.webp" width="1290" height="825" alt="Udvikling in Golfsocial with Indendørs picked: the graph of your indoor HCP over five rounds, ending at 4,3, down 0,9, and the label Dit indendørs HCP" /></span>
+        </figure>
+      <figure class="lp-float lp-float--near lp-inudv__rounds">
+          <span class="lp-float__in"><img loading="lazy" decoding="async" src="images/lp-in-udv-runder.webp" width="1290" height="816" alt="Your latest indoor rounds in Golfsocial: 79 on Club de Golf Chapultepec, 81 on Bernardus Golf and 78 on Kawana Hotel Fuji Course, each with your indoor HCP after the round in orange" /></span>
+        </figure>
+    </div>
+  </section>
+
+  <!-- ════════════════════ 7 · THE SOCIAL SIDE : the paper plane ════════════════════ -->
+  <section class="lp-group">
+    <div class="lp-moment__text">
+      <h2 class="lp-moment__title" data-da="Vennerne ser runden i feedet" data-en="Your friends see the round in the feed">Vennerne ser runden i feedet</h2>
+      <p class="lp-moment__p" data-da="Runden står i feedet som spillet indendørs, med centret som sted og banen fra simulatoren. Vennerne kan give en reaktion og skrive en kommentar, ligesom til en runde på banen. Og du ser deres runder fra båsen." data-en="The round shows in the feed as played indoors, with the centre as the place and the course from the simulator. Your friends can react and leave a comment, just like on a round out on the course. And you see their rounds from the bay.">Runden står i feedet som spillet indendørs, med centret som sted og banen fra simulatoren. Vennerne kan give en reaktion og skrive en kommentar, ligesom til en runde på banen. Og du ser deres runder fra båsen.</p>
+    </div>
+    <div class="lp-group__visual lp-group__visual--social">
+      <figure class="lp-float lp-float--near lp-social__post">
+          <span class="lp-float__in"><img loading="lazy" decoding="async" src="images/lp-in-social.webp" width="1224" height="1758" alt="A friend's indoor round in the Golfsocial feed: Mikkel Andersen spillede indendørs at Simgolf København, 81 strokes, 33 points, HCP 9,1 in orange, a picture of Club de Golf Chapultepec, reactions, and two comments from friends planning the next round in the bay" /></span>
+        </figure>
+    </div>
+  </section>
+
+  <!-- ════════════════════ 8 · THE FACTS : one per line ════════════════════ -->
   <section class="lp-facts">
     <div class="lp-facts__head">
       <h2 class="lp-facts__title" data-da="Indendørs runder i Golfsocial" data-en="Indoor rounds in Golfsocial">Indendørs runder i Golfsocial</h2>
@@ -242,9 +272,9 @@
       <div class="lp-facts__row"><dt data-da="Sådan" data-en="How">Sådan</dt><dd data-da="Et billede af skærmen, når I har spillet færdig" data-en="A photo of the screen when you are done">Et billede af skærmen, når I har spillet færdig</dd></div>
       <div class="lp-facts__row"><dt data-da="Appen læser" data-en="The app reads">Appen læser</dt><dd data-da="Banen, par, din tee og dine slag" data-en="The course, par, your tee and your strokes">Banen, par, din tee og dine slag</dd></div>
       <div class="lp-facts__row"><dt data-da="Vennerne" data-en="Friends">Vennerne</dt><dd data-da="Kobl navnene på skærmen til dine venner, så får de runden" data-en="Link the names on the screen to your friends, and they get the round">Kobl navnene på skærmen til dine venner, så får de runden</dd></div>
-      <div class="lp-facts__row"><dt data-da="I feedet" data-en="In the feed">I feedet</dt><dd data-da="Runden står som spillet indendørs, med centret som sted" data-en="The round shows as played indoors, with the centre as the place">Runden står som spillet indendørs, med centret som sted</dd></div>
+      <div class="lp-facts__row"><dt data-da="I feedet" data-en="In the feed">I feedet</dt><dd data-da="Står som spillet indendørs, og vennerne kan reagere og kommentere" data-en="Shows as played indoors, and friends can react and comment">Står som spillet indendørs, og vennerne kan reagere og kommentere</dd></div>
       <div class="lp-facts__row"><dt data-da="Handicap" data-en="Handicap">Handicap</dt><dd data-da="Tæller ikke til dit DGU-handicap" data-en="Does not count towards your DGU handicap">Tæller ikke til dit DGU-handicap</dd></div>
-      <div class="lp-facts__row"><dt data-da="Dine tal" data-en="Your stats">Dine tal</dt><dd data-da="Holdes adskilt fra dine runder udendørs" data-en="Kept separate from your outdoor rounds">Holdes adskilt fra dine runder udendørs</dd></div>
+      <div class="lp-facts__row"><dt data-da="Udvikling" data-en="Development">Udvikling</dt><dd data-da="Egen side med grafen over dit indendørs HCP" data-en="Its own page with the graph of your indoor HCP">Egen side med grafen over dit indendørs HCP</dd></div>
       <div class="lp-facts__row"><dt data-da="Pris" data-en="Price">Pris</dt><dd data-da="Gratis" data-en="Free">Gratis</dd></div>
     </dl>
   </section>
@@ -296,7 +326,11 @@
       </details>
       <details class="faq__item">
         <summary class="faq__q"><span class="faq__q-text" data-da="Kommer indendørs runder med i min udvikling?" data-en="Do indoor rounds count in my development?">Kommer indendørs runder med i min udvikling?</span><svg class="faq__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5l7 7 7-7"/></svg></summary>
-        <p class="faq__a" data-da="Ja, for sig selv. De står i feedet og på din profil som indendørs, og i din udvikling holdes de adskilt fra dine runder udendørs." data-en="Yes, on their own. They show in the feed and on your profile as indoor, and in your development they are kept separate from your outdoor rounds.">Ja, for sig selv. De står i feedet og på din profil som indendørs, og i din udvikling holdes de adskilt fra dine runder udendørs.</p>
+        <p class="faq__a" data-da="Ja, for sig selv. Indendørs har sin egen side under Udvikling med dine runder fra simulatoren, og fra tre runder grafen over dit indendørs HCP. Dine runder udendørs blandes ikke ind." data-en="Yes, on their own. Indoor has its own page under Development with your simulator rounds, and from three rounds the graph of your indoor HCP. Your outdoor rounds are kept out of it.">Ja, for sig selv. Indendørs har sin egen side under Udvikling med dine runder fra simulatoren, og fra tre runder grafen over dit indendørs HCP. Dine runder udendørs blandes ikke ind.</p>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q"><span class="faq__q-text" data-da="Kan vennerne kommentere min indendørs runde?" data-en="Can friends comment on my indoor round?">Kan vennerne kommentere min indendørs runde?</span><svg class="faq__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5l7 7 7-7"/></svg></summary>
+        <p class="faq__a" data-da="Ja. Runden kommer i feedet som dine andre runder, og vennerne kan give en reaktion og skrive en kommentar." data-en="Yes. The round lands in the feed like your other rounds, and your friends can react and leave a comment.">Ja. Runden kommer i feedet som dine andre runder, og vennerne kan give en reaktion og skrive en kommentar.</p>
       </details>
       <details class="faq__item">
         <summary class="faq__q"><span class="faq__q-text" data-da="Kan vennerne se, hvor vi spillede?" data-en="Can friends see where we played?">Kan vennerne se, hvor vi spillede?</span><svg class="faq__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5l7 7 7-7"/></svg></summary>
