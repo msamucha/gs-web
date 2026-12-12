@@ -528,9 +528,9 @@
 .lp-bane__fields .lp-float__in { border-radius: 3rem; }
 
 /* your indoor development: the graph of your indoor HCP, and the rounds under it (Michel 12/12) */
-.lp-moment__visual--inudv { height: 56rem; }
+.lp-moment__visual--inudv { height: 59rem; }
 .lp-inudv__curve { top: 0; left: 0; width: 46rem; }
-.lp-inudv__rounds { top: 28rem; left: 22rem; width: 42rem; z-index: 3; }
+.lp-inudv__rounds { top: 29.2rem; left: 22rem; width: 42rem; z-index: 3; }
 .lp-inudv__curve .lp-float__in, .lp-inudv__rounds .lp-float__in { border-radius: 2.6rem; }
 
 /* the social side: a friend's indoor round in the feed, with reactions and comments */
@@ -1064,9 +1064,9 @@
   .lp-group__visual--bane { width: 100%; height: 25rem; margin-bottom: 4rem; }
   .lp-bane__fields { top: 0; left: 0; width: 100%; }
   .lp-bane__fields .lp-float__in { border-radius: 2.2rem; }
-  .lp-moment__visual--inudv { height: 38rem; }
+  .lp-moment__visual--inudv { height: 39.5rem; }
   .lp-inudv__curve { width: 30rem; }
-  .lp-inudv__rounds { top: 18.6rem; left: auto; right: 0; width: 28rem; }
+  .lp-inudv__rounds { top: 19.2rem; left: auto; right: 0; width: 28rem; }
   .lp-inudv__curve .lp-float__in, .lp-inudv__rounds .lp-float__in { border-radius: 1.8rem; }
   .lp-group__visual--social { width: 30.6rem; height: 45rem; margin-bottom: 5rem; }
   .lp-social__post { top: 0; width: 100%; }
