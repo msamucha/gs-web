@@ -58,7 +58,7 @@
   .brod { font-size:26px; line-height:1.5; margin-top:32px; }
   .brod + .brod { margin-top:16px; }
   .praemie { display:flex; align-items:center; gap:36px; margin-top:auto; }
-  .praemie img { width:196px; margin-left:-6px; }
+  .praemie img { width:132px; margin:0 0 -14px -14px; }
   .praemie p { font-size:26px; font-weight:700; line-height:1.3; letter-spacing:-.5px; }
 
   /* Kortet, som det ser ud i appen (SponsoredChallengeCard, 373 x 380) */
@@ -84,11 +84,22 @@
   .marts .hvad { font-size:26px; font-weight:700; line-height:1.3; letter-spacing:-.5px; margin-top:auto; }
   .marts .ting { position:absolute; left:1130px; top:290px; height:800px; filter:drop-shadow(0 24px 48px rgba(30,50,65,.26)); }
 
+  /* 8 til 11: appen */
+  .app .stage { display:grid; grid-template-columns:540px 620px; column-gap:200px; align-items:center; justify-content:center; }
+  .app .tlf { width:356px; justify-self:center; filter:drop-shadow(0 30px 50px rgba(20,25,20,.2)); }
+
+  /* Pilen ned til næste slide */
+  .pil { position:absolute; z-index:3; left:50%; bottom:32px; width:52px; height:52px; margin-left:-26px; border:0; border-radius:50%; background:rgba(11,11,10,.06); color:inherit; cursor:pointer; display:grid; place-items:center; transition:background .2s; }
+  .pil:hover { background:rgba(11,11,10,.13); }
+  .pil:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+  .pil svg { width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+  .forside .pil { background:rgba(255,255,255,.14); } .forside .pil:hover { background:rgba(255,255,255,.26); }
+
   /* Telefon og andre høje skærme: samme indhold under hinanden */
   @media (max-aspect-ratio:1/1) {
     html { scroll-snap-type:none; }
     .slide { height:auto; }
-    .stage, .brev .stage, .serien .stage, .maaned .stage { position:relative; left:0; top:0; width:auto; height:auto; max-width:620px; margin:0 auto; transform:none; display:block; padding:72px 24px; }
+    .stage, .brev .stage, .serien .stage, .maaned .stage, .app .stage { position:relative; left:0; top:0; width:auto; height:auto; max-width:620px; margin:0 auto; transform:none; display:block; padding:72px 24px; }
     h2 { font-size:40px; letter-spacing:-1.4px; }
     .dato, .brod, .brev .tekst, .praemie p, .marts .hvad { font-size:18px; }
     .dato { margin-top:10px; } .brod { margin-top:22px; }
@@ -107,13 +118,15 @@
     .kort { border-radius:22px; }
     .billedtekst { position:static; font-size:15px; margin-top:14px; }
     .maaned .tekst { margin-top:44px; }
-    .praemie { margin-top:32px; gap:22px; } .praemie br { display:none; } .praemie img { width:130px; }
+    .praemie { margin-top:32px; gap:22px; } .praemie br { display:none; } .praemie img { width:104px; margin-bottom:0; }
+    .app .tlf { width:74%; margin:44px auto 0; } .app .stage { display:flex; flex-direction:column-reverse; }
+    .pil { display:none; } .forside .pil { display:grid; bottom:28px; left:auto; right:24px; margin:0; }
     .marts .stage { padding-bottom:0; }
     .marts .tekst { position:static; width:auto; height:auto; } .marts .hvad { margin-top:28px; }
     .marts .ting { position:static; height:auto; width:78%; margin:44px auto -20px; }
   }
   @media print {
-    @page { size:1920px 1080px; margin:0; }
+    @page { size:1920px 1080px; margin:0; } .pil { display:none; }
     .slide { width:1920px; height:1080px; break-after:page; } .slide:last-of-type { break-after:auto; }
     * { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
   }
@@ -124,7 +137,7 @@
 <section class="slide forside"><img class="flade" src="images/golfexperten-2027/forside.webp" alt="Golfer midt i et sving i simulatoren"><div class="stage">
   <div class="logoer"><img class="gs" src="images/golfexperten-2027/logo.svg" alt="Golfsocial"><img class="ge" src="images/golfexperten-2027/golfexperten-logo.svg" alt="Golfexperten"></div>
   <h1>Fire challenges<br>fra januar til april</h1>
-  <p class="fra">Til Kim fra Michel, december 2026</p>
+  <p class="fra">Golfexperten, december 2026</p>
 </div></section>
 
 <section class="slide brev"><div class="stage">
@@ -133,7 +146,7 @@
     <p>Tak for en god snak i torsdags. Her er mit forslag til, hvordan vi kan gribe det an :)</p>
     <p>Vi vil mægtig gerne lave en hel serie med jer, én challenge om måneden fra januar til april. De første to spiller man i simulatoren, i marts tæller alle runder, og i april skal vi ud på banen igen.</p>
     <p>Præmierne er gavekort, ligesom du foreslog, så der er ikke noget, der skal pakkes og sendes. I marts køber vi selv et større gavekort hos jer til en ny driver, lige inden sæsonen starter.</p>
-    <p>Vi sætter det hele op i appen. I får også tekst, banner og en kort film til jeres nyhedsbrev, så folk kan se, hvordan man scanner sin score fra simulatoren.</p>
+    <p>Vi sætter det hele op i appen, og bagest kan du se, hvordan det ser ud. I får også tekst, banner og en kort film til jeres nyhedsbrev, så folk kan se, hvordan man scanner sin score fra simulatoren.</p>
     <p>Datoer, opgaver og beløb er mit bud, så sig endelig til, hvis noget skal være anderledes.</p>
     <p>Michel</p>
   </div>
@@ -142,12 +155,12 @@
 
 <section class="slide serien"><div class="stage">
   <h2>Én challenge om måneden</h2>
-  <p class="afgift">Jeres gavekort er på 200&nbsp;kr. pr. vinder, så der skal ikke betales gevinstafgift.</p>
+  <p class="afgift">Der er én vinder hver gang, og vi betaler gevinstafgiften.</p>
   <div class="paneler">
-    <div class="panel"><img src="images/golfexperten-2027/panel-jan.webp" alt=""><h3>Januar</h3><p><b>Kom ind i varmen</b><br>11. til 31. januar<br>5 gavekort på 200&nbsp;kr.</p></div>
-    <div class="panel"><img src="images/golfexperten-2027/panel-feb.webp" alt=""><h3>Februar</h3><p><b>Birdiejagten</b><br>1. til 28. februar<br>5 gavekort på 200&nbsp;kr.</p></div>
+    <div class="panel"><img src="images/golfexperten-2027/panel-jan.webp" alt=""><h3>Januar</h3><p><b>Kom ind i varmen</b><br>11. til 31. januar<br>Gavekort på 500&nbsp;kr.</p></div>
+    <div class="panel"><img src="images/golfexperten-2027/panel-feb.webp" alt=""><h3>Februar</h3><p><b>Birdiejagten</b><br>1. til 28. februar<br>Gavekort på 500&nbsp;kr.</p></div>
     <div class="panel"><img src="images/golfexperten-2027/panel-mar.webp" alt=""><h3>Marts</h3><p><b>Ny driver til sæsonen</b><br>1. til 31. marts<br>Gavekort til en driver</p></div>
-    <div class="panel"><img src="images/golfexperten-2027/panel-apr.webp" alt=""><h3>April</h3><p><b>Årets første runde</b><br>1. til 30. april<br>5 gavekort på 200&nbsp;kr.</p></div>
+    <div class="panel"><img src="images/golfexperten-2027/panel-apr.webp" alt=""><h3>April</h3><p><b>Årets første runde</b><br>1. til 30. april<br>Gavekort på 500&nbsp;kr.</p></div>
   </div>
 </div></section>
 
@@ -158,7 +171,7 @@
     </div><p class="billedtekst">Sådan ser den ud i appen</p></div>
   <div class="tekst"><h2>Januar</h2><p class="dato">11. til 31. januar</p>
     <p class="brod">Den første skal være nem at komme med på. Man spiller en runde i simulatoren og scanner scoren ind i appen, så har man et lod.</p><p class="brod">Den vil være god at have med i jeres nyhedsbrev.</p>
-    <div class="praemie"><img src="images/golfexperten-2027/gavekort.webp" alt="Fem gavekort på 200 kr. til Golfexperten"><p>5 vindere får et gavekort<br>på 200&nbsp;kr.</p></div></div>
+    <div class="praemie"><img src="images/golfexperten-2027/gavekort.webp" alt="Gavekort på 500 kr. til Golfexperten"><p>1 vinder får et gavekort <br>på 500&nbsp;kr.</p></div></div>
 </div></section>
 
 <section class="slide maaned" style="--bg:#ebefe9"><div class="stage">
@@ -168,7 +181,7 @@
     </div></div>
   <div class="tekst"><h2>Februar</h2><p class="dato">1. til 28. februar</p>
     <p class="brod">Nu skal der laves en birdie i simulatoren. Appen finder den selv på scorekortet, og hver runde med en birdie giver et lod.</p>
-    <div class="praemie"><img src="images/golfexperten-2027/gavekort.webp" alt="Fem gavekort på 200 kr. til Golfexperten"><p>5 vindere får et gavekort<br>på 200&nbsp;kr.</p></div></div>
+    <div class="praemie"><img src="images/golfexperten-2027/gavekort.webp" alt="Gavekort på 500 kr. til Golfexperten"><p>1 vinder får et gavekort <br>på 500&nbsp;kr.</p></div></div>
 </div></section>
 
 <section class="slide marts"><img class="flade" src="images/golfexperten-2027/marts.webp" alt=""><div class="stage">
@@ -185,16 +198,39 @@
     </div></div>
   <div class="tekst"><h2>April</h2><p class="dato">1. til 30. april</p>
     <p class="brod">Så er vi ude igen. Man spiller en runde på banen i april, og så har man et lod. Runderne kommer selv ind i appen fra DGU.</p>
-    <div class="praemie"><img src="images/golfexperten-2027/gavekort.webp" alt="Fem gavekort på 200 kr. til Golfexperten"><p>5 vindere får et gavekort<br>på 200&nbsp;kr.</p></div></div>
+    <div class="praemie"><img src="images/golfexperten-2027/gavekort.webp" alt="Gavekort på 500 kr. til Golfexperten"><p>1 vinder får et gavekort <br>på 500&nbsp;kr.</p></div></div>
 </div></section>
 
+<section class="slide app" style="--bg:#f6f6f4"><div class="stage">
+  <img class="tlf" src="images/golfexperten-2027/app-feed.webp" alt="Challengen øverst i feedet">
+  <div class="tekst"><h2>Øverst i feedet</h2><p class="brod">Challengen ligger øverst i feedet med jeres logo og navn. Det er det første, folk ser, når de åbner appen.</p><p class="brod">Et tryk på Deltag, og så er man i gang.</p></div>
+</div></section>
+<section class="slide app" style="--bg:#f6f6f4"><div class="stage">
+  <img class="tlf" src="images/golfexperten-2027/app-deltag.webp" alt="Tilmeldingen til challengen">
+  <div class="tekst"><h2>Når man deltager</h2><p class="brod">Her kan man se, hvem der står bag, hvad man kan vinde, og hvornår vi trækker vinderen.</p><p class="brod">Der er også et link direkte til golfexperten.dk.</p></div>
+</div></section>
+<section class="slide app" style="--bg:#f6f6f4"><div class="stage">
+  <img class="tlf" src="images/golfexperten-2027/app-sponsor.webp" alt="Golfexpertens side i appen">
+  <div class="tekst"><h2>Jeres egen side</h2><p class="brod">I får jeres egen side inde i challengen. Her kan I skrive om jer selv, vise billeder og butikker og linke til webshoppen.</p><p class="brod">Tekst og billeder her er bare et eksempel. I sender jeres egne, så sætter vi dem ind.</p></div>
+</div></section>
+<section class="slide app" style="--bg:#f6f6f4"><div class="stage">
+  <img class="tlf" src="images/golfexperten-2027/app-runder.webp" alt="Runderne på challengens side">
+  <div class="tekst"><h2>Runderne, der tæller</h2><p class="brod">Når nogen har klaret opgaven, dukker runden op på challengens side, så alle kan følge med.</p><p class="brod">Når challengen er slut, trækker vi vinderen. I får at vide, hvor mange der var med, og hvor mange der trykkede videre til jer.</p></div>
+</div></section>
 <script>
   // Skalerer lærredet til vinduet, og piletasterne bladrer
   const fit = () => document.documentElement.style.setProperty('--s', Math.min(innerWidth / 1920, innerHeight / 1080));
   addEventListener('resize', fit); fit();
   const s = [...document.querySelectorAll('.slide')];
+  // Pil på alle slides undtagen den sidste: glider ned til den næste
+  s.slice(0, -1).forEach((x, i) => {
+    const k = document.createElement('button'); k.className = 'pil'; k.type = 'button'; k.setAttribute('aria-label', 'Næste slide');
+    k.innerHTML = '<svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg>';
+    k.onclick = () => s[i + 1].scrollIntoView({ behavior:'smooth' }); x.append(k);
+  });
   addEventListener('keydown', e => {
     const n = Math.round(scrollY / innerHeight), go = i => { e.preventDefault(); s[Math.max(0, Math.min(s.length - 1, i))].scrollIntoView({ behavior:'smooth' }); };
+    if (e.key === ' ' && e.target.closest?.('.pil')) return; // mellemrum på pilen er et klik
     if (['ArrowRight', 'ArrowDown', ' ', 'PageDown'].includes(e.key)) go(n + 1);
     if (['ArrowLeft', 'ArrowUp', 'PageUp'].includes(e.key)) go(n - 1);
     if (e.key === 'Home') go(0);
