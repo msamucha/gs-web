@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fire challenges med Golfexperten</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Forslag til fire challenges fra januar til april 2027.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#0b0b0a; --font:'Helvetica Neue', Inter, Helvetica, Arial, sans-serif; --s:1; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-snap-type:y mandatory; background:#fff; }
+  body { color:var(--ink); font-family:var(--font); -webkit-font-smoothing:antialiased; }
+  img { display:block; }
+  .slide { width:100%; height:100vh; scroll-snap-align:start; position:relative; overflow:hidden; background:var(--bg,#fff); }
+  .flade { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  /* Alt er tegnet på et lærred på 1920 x 1080, som skaleres til vinduet */
+  .stage { position:absolute; left:50%; top:50%; width:1920px; height:1080px; transform:translate(-50%,-50%) scale(var(--s)); }
+  h1, h2, h3 { font-weight:700; text-wrap:balance; }
+  p { text-wrap:pretty; }
+  h2 { font-size:68px; line-height:1; letter-spacing:-2.4px; }
+
+  /* 1 Forside */
+  .forside { --bg:#060605; color:#fff; }
+  .forside .flade { object-position:100% 50%; }
+  .forside .stage > * { position:absolute; left:220px; }
+  .logoer { display:flex; align-items:center; gap:28px; top:160px; }
+  .logoer .gs { height:26px; filter:invert(1); }
+  .logoer .ge { height:58px; }
+  .forside h1 { bottom:236px; font-size:88px; line-height:1.04; letter-spacing:-3.2px; }
+  .forside .fra { bottom:160px; font-size:26px; }
+
+  /* 2 Brev */
+  .brev .stage { display:grid; grid-template-columns:700px 440px; column-gap:200px; align-content:center; justify-content:center; align-items:center; }
+  .brev .tekst { display:flex; flex-direction:column; gap:24px; font-size:26px; line-height:1.5; }
+  .brev .hej { font-size:44px; font-weight:700; letter-spacing:-1.4px; line-height:1.1; margin-bottom:6px; }
+  .brev .foto { width:440px; height:594px; object-fit:cover; border-radius:14px; }
+
+  /* 3 Serien */
+  .serien .stage { display:flex; flex-direction:column; justify-content:center; padding:0 220px; }
+  .serien .afgift { font-size:24px; line-height:1.45; margin-top:20px; }
+  .paneler { display:grid; grid-template-columns:repeat(4,1fr); gap:40px; margin-top:72px; }
+  .panel img { width:100%; height:440px; object-fit:cover; object-position:50% 12%; border-radius:14px; }
+  .panel:nth-child(1) img, .panel:nth-child(3) img { object-position:50% 80%; }
+  .panel h3 { font-size:32px; letter-spacing:-.9px; line-height:1.1; margin:28px 0 10px; }
+  .panel p { font-size:21px; line-height:1.5; }
+  .panel b { font-weight:500; }
+
+  /* 4, 5 og 7: kortet fra appen til venstre, teksten til højre */
+  .maaned .stage { display:grid; grid-template-columns:540px 620px; column-gap:200px; align-content:center; justify-content:center; }
+  .maaned .venstre { position:relative; }
+  .billedtekst { position:absolute; left:0; top:calc(100% + 24px); font-size:20px; }
+  .maaned .tekst { display:flex; flex-direction:column; }
+  .dato { font-size:26px; line-height:1.4; margin-top:16px; }
+  .brod { font-size:26px; line-height:1.5; margin-top:32px; }
+  .brod + .brod { margin-top:16px; }
+  .praemie { display:flex; align-items:center; gap:36px; margin-top:auto; }
+  .praemie img { width:196px; margin-left:-6px; }
+  .praemie p { font-size:26px; font-weight:700; line-height:1.3; letter-spacing:-.5px; }
+
+  /* Kortet, som det ser ud i appen (SponsoredChallengeCard, 373 x 380) */
+  .kort { container-type:inline-size; position:relative; width:100%; aspect-ratio:373/380; border-radius:32px; overflow:hidden; color:#fff; background:#1E322D; }
+  .kort * { --u:calc(100cqw / 373); }
+  .kort > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .kort::after { content:''; position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.5) 0%, rgba(0,0,0,0) 28%, rgba(0,0,0,0) 35%, rgba(0,0,0,.8) 80%, rgba(0,0,0,.9) 100%), rgba(0,0,0,.2); }
+  .op, .ned { position:absolute; z-index:1; left:5.36%; right:5.36%; }
+  .op { top:6.6%; display:flex; justify-content:space-between; align-items:center; }
+  .op img { height:calc(38 * var(--u)); }
+  .op span, .bund { font-size:calc(15 * var(--u)); font-weight:500; letter-spacing:-.02em; }
+  .ned { bottom:7%; }
+  .mrk { font-family:'SF Mono', ui-monospace, Menlo, Consolas, monospace; font-size:calc(13 * var(--u)); font-weight:500; letter-spacing:.08em; display:flex; align-items:center; gap:calc(8 * var(--u)); margin-bottom:calc(6 * var(--u)); }
+  .mrk i { width:calc(9 * var(--u)); height:calc(9 * var(--u)); border-radius:50%; background:#18a138; }
+  .navn { font-size:calc(28 * var(--u)); font-weight:700; line-height:1.15; letter-spacing:-.036em; }
+  .sub { font-size:calc(15 * var(--u)); line-height:1.36; letter-spacing:-.02em; opacity:.9; margin-top:calc(2 * var(--u)); }
+  .bund { display:flex; justify-content:space-between; align-items:center; margin-top:calc(16 * var(--u)); }
+  .knap { background:#18a138; border-radius:999px; padding:calc(10 * var(--u)) calc(20 * var(--u)); font-size:calc(17 * var(--u)); line-height:1.2; }
+
+  /* 6 Marts */
+  .marts { --bg:#dbe9f1; }
+  .marts .tekst { position:absolute; left:280px; top:255px; width:620px; height:550px; display:flex; flex-direction:column; }
+  .marts .hvad { font-size:26px; font-weight:700; line-height:1.3; letter-spacing:-.5px; margin-top:auto; }
+  .marts .ting { position:absolute; left:1130px; top:290px; height:800px; filter:drop-shadow(0 24px 48px rgba(30,50,65,.26)); }
+
+  /* Telefon og andre høje skærme: samme indhold under hinanden */
+  @media (max-aspect-ratio:1/1) {
+    html { scroll-snap-type:none; }
+    .slide { height:auto; }
+    .stage, .brev .stage, .serien .stage, .maaned .stage { position:relative; left:0; top:0; width:auto; height:auto; max-width:620px; margin:0 auto; transform:none; display:block; padding:72px 24px; }
+    h2 { font-size:40px; letter-spacing:-1.4px; }
+    .dato, .brod, .brev .tekst, .praemie p, .marts .hvad { font-size:18px; }
+    .dato { margin-top:10px; } .brod { margin-top:22px; }
+    .forside { height:100svh; }
+    .forside .flade { object-position:80% 50%; }
+    .forside::before { content:''; position:absolute; inset:0; z-index:1; background:linear-gradient(180deg, rgba(6,6,5,0) 45%, rgba(6,6,5,.85) 85%); }
+    .forside .stage { position:absolute; inset:0; z-index:2; max-width:none; }
+    .forside .stage > * { left:24px; }
+    .logoer { top:32px; gap:18px; } .logoer .gs { height:19px; } .logoer .ge { height:42px; }
+    .forside h1 { font-size:44px; letter-spacing:-1.5px; bottom:92px; } .forside .fra { font-size:17px; bottom:44px; }
+    .brev .tekst { gap:18px; } .brev .hej { font-size:32px; }
+    .brev .foto { width:100%; height:auto; aspect-ratio:4/5; margin-top:48px; }
+    .serien .afgift { font-size:18px; }
+    .paneler { grid-template-columns:1fr 1fr; gap:36px 16px; margin-top:36px; }
+    .panel img { height:auto; aspect-ratio:4/5; } .panel h3 { font-size:22px; margin:16px 0 6px; } .panel p { font-size:15px; }
+    .kort { border-radius:22px; }
+    .billedtekst { position:static; font-size:15px; margin-top:14px; }
+    .maaned .tekst { margin-top:44px; }
+    .praemie { margin-top:32px; gap:22px; } .praemie br { display:none; } .praemie img { width:130px; }
+    .marts .stage { padding-bottom:0; }
+    .marts .tekst { position:static; width:auto; height:auto; } .marts .hvad { margin-top:28px; }
+    .marts .ting { position:static; height:auto; width:78%; margin:44px auto -20px; }
+  }
+  @media print {
+    @page { size:1920px 1080px; margin:0; }
+    .slide { width:1920px; height:1080px; break-after:page; } .slide:last-of-type { break-after:auto; }
+    * { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  }
+</style>
+</head>
+<body>
+
+<section class="slide forside"><img class="flade" src="images/golfexperten-2027/forside.webp" alt="Golfer midt i et sving i simulatoren"><div class="stage">
+  <div class="logoer"><img class="gs" src="images/golfexperten-2027/logo.svg" alt="Golfsocial"><img class="ge" src="images/golfexperten-2027/golfexperten-logo.svg" alt="Golfexperten"></div>
+  <h1>Fire challenges<br>fra januar til april</h1>
+  <p class="fra">Til Kim fra Michel, december 2026</p>
+</div></section>
+
+<section class="slide brev"><div class="stage">
+  <div class="tekst">
+    <p class="hej">Hej Kim</p>
+    <p>Tak for en god snak i torsdags. Her er mit forslag til, hvordan vi kan gribe det an :)</p>
+    <p>Vi vil mægtig gerne lave en hel serie med jer, én challenge om måneden fra januar til april. De første to spiller man i simulatoren, i marts tæller alle runder, og i april skal vi ud på banen igen.</p>
+    <p>Præmierne er gavekort, ligesom du foreslog, så der er ikke noget, der skal pakkes og sendes. I marts køber vi selv et større gavekort hos jer til en ny driver, lige inden sæsonen starter.</p>
+    <p>Vi sætter det hele op i appen. I får også tekst, banner og en kort film til jeres nyhedsbrev, så folk kan se, hvordan man scanner sin score fra simulatoren.</p>
+    <p>Datoer, opgaver og beløb er mit bud, så sig endelig til, hvis noget skal være anderledes.</p>
+    <p>Michel</p>
+  </div>
+  <img class="foto" src="images/golfexperten-2027/brev.webp" alt="En golfer alene på en tåget range">
+</div></section>
+
+<section class="slide serien"><div class="stage">
+  <h2>Én challenge om måneden</h2>
+  <p class="afgift">Jeres gavekort er på 200&nbsp;kr. pr. vinder, så der skal ikke betales gevinstafgift.</p>
+  <div class="paneler">
+    <div class="panel"><img src="images/golfexperten-2027/panel-jan.webp" alt=""><h3>Januar</h3><p><b>Kom ind i varmen</b><br>11. til 31. januar<br>5 gavekort på 200&nbsp;kr.</p></div>
+    <div class="panel"><img src="images/golfexperten-2027/panel-feb.webp" alt=""><h3>Februar</h3><p><b>Birdiejagten</b><br>1. til 28. februar<br>5 gavekort på 200&nbsp;kr.</p></div>
+    <div class="panel"><img src="images/golfexperten-2027/panel-mar.webp" alt=""><h3>Marts</h3><p><b>Ny driver til sæsonen</b><br>1. til 31. marts<br>Gavekort til en driver</p></div>
+    <div class="panel"><img src="images/golfexperten-2027/panel-apr.webp" alt=""><h3>April</h3><p><b>Årets første runde</b><br>1. til 30. april<br>5 gavekort på 200&nbsp;kr.</p></div>
+  </div>
+</div></section>
+
+<section class="slide maaned" style="--bg:#f3efe9"><div class="stage">
+  <div class="venstre"><div class="kort"><img src="images/golfexperten-2027/kort-jan.webp" alt="">
+      <div class="op"><img src="images/golfexperten-2027/golfexperten-logo.svg" alt="Golfexperten"><span>Sponsoreret af Golfexperten</span></div>
+      <div class="ned"><div class="mrk"><i></i>CHALLENGE</div><div class="navn">Kom ind i varmen</div><div class="sub">Spil en runde i simulatoren · Vind et gavekort</div><div class="bund"><span>Vær den første</span><span class="knap">Deltag</span></div></div>
+    </div><p class="billedtekst">Sådan ser den ud i appen</p></div>
+  <div class="tekst"><h2>Januar</h2><p class="dato">11. til 31. januar</p>
+    <p class="brod">Den første skal være nem at komme med på. Man spiller en runde i simulatoren og scanner scoren ind i appen, så har man et lod.</p><p class="brod">Den vil være god at have med i jeres nyhedsbrev.</p>
+    <div class="praemie"><img src="images/golfexperten-2027/gavekort.webp" alt="Fem gavekort på 200 kr. til Golfexperten"><p>5 vindere får et gavekort<br>på 200&nbsp;kr.</p></div></div>
+</div></section>
+
+<section class="slide maaned" style="--bg:#ebefe9"><div class="stage">
+  <div class="venstre"><div class="kort"><img src="images/golfexperten-2027/kort-feb.webp" alt="">
+      <div class="op"><img src="images/golfexperten-2027/golfexperten-logo.svg" alt="Golfexperten"><span>Sponsoreret af Golfexperten</span></div>
+      <div class="ned"><div class="mrk"><i></i>CHALLENGE</div><div class="navn">Birdiejagten</div><div class="sub">Lav en birdie i simulatoren · Vind et gavekort</div><div class="bund"><span>Vær den første</span><span class="knap">Deltag</span></div></div>
+    </div></div>
+  <div class="tekst"><h2>Februar</h2><p class="dato">1. til 28. februar</p>
+    <p class="brod">Nu skal der laves en birdie i simulatoren. Appen finder den selv på scorekortet, og hver runde med en birdie giver et lod.</p>
+    <div class="praemie"><img src="images/golfexperten-2027/gavekort.webp" alt="Fem gavekort på 200 kr. til Golfexperten"><p>5 vindere får et gavekort<br>på 200&nbsp;kr.</p></div></div>
+</div></section>
+
+<section class="slide marts"><img class="flade" src="images/golfexperten-2027/marts.webp" alt=""><div class="stage">
+  <div class="tekst"><h2>Marts</h2><p class="dato">1. til 31. marts</p>
+    <p class="brod">Den her giver vi. Vi køber et gavekort hos jer, så der er til en helt ny driver. Alle runder tæller, både i simulatoren og på banen, og hver runde giver et lod.</p>
+    <p class="brod">Vinderen kan komme ind i en af jeres butikker, prøve sig frem og være klar til sæsonen.</p>
+    <p class="hvad">1 vinder får et gavekort til en ny driver</p></div>
+  <img class="ting" src="images/golfexperten-2027/praemie-driver.webp" alt="Driver">
+</div></section>
+<section class="slide maaned" style="--bg:#e6eef5"><div class="stage">
+  <div class="venstre"><div class="kort"><img src="images/golfexperten-2027/kort-apr.webp" alt="">
+      <div class="op"><img src="images/golfexperten-2027/golfexperten-logo.svg" alt="Golfexperten"><span>Sponsoreret af Golfexperten</span></div>
+      <div class="ned"><div class="mrk"><i></i>CHALLENGE</div><div class="navn">Årets første runde</div><div class="sub">Spil en runde på banen · Vind et gavekort</div><div class="bund"><span>Vær den første</span><span class="knap">Deltag</span></div></div>
+    </div></div>
+  <div class="tekst"><h2>April</h2><p class="dato">1. til 30. april</p>
+    <p class="brod">Så er vi ude igen. Man spiller en runde på banen i april, og så har man et lod. Runderne kommer selv ind i appen fra DGU.</p>
+    <div class="praemie"><img src="images/golfexperten-2027/gavekort.webp" alt="Fem gavekort på 200 kr. til Golfexperten"><p>5 vindere får et gavekort<br>på 200&nbsp;kr.</p></div></div>
+</div></section>
+
+<script>
+  // Skalerer lærredet til vinduet, og piletasterne bladrer
+  const fit = () => document.documentElement.style.setProperty('--s', Math.min(innerWidth / 1920, innerHeight / 1080));
+  addEventListener('resize', fit); fit();
+  const s = [...document.querySelectorAll('.slide')];
+  addEventListener('keydown', e => {
+    const n = Math.round(scrollY / innerHeight), go = i => { e.preventDefault(); s[Math.max(0, Math.min(s.length - 1, i))].scrollIntoView({ behavior:'smooth' }); };
+    if (['ArrowRight', 'ArrowDown', ' ', 'PageDown'].includes(e.key)) go(n + 1);
+    if (['ArrowLeft', 'ArrowUp', 'PageUp'].includes(e.key)) go(n - 1);
+    if (e.key === 'Home') go(0);
+    if (e.key === 'End') go(s.length - 1);
+  });
+</script>
+</body>
+</html>
