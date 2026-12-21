@@ -88,14 +88,13 @@
   .app .stage { display:grid; grid-template-columns:540px 620px; column-gap:200px; align-items:center; justify-content:center; }
   .app .tlf { width:356px; justify-self:center; filter:drop-shadow(0 30px 50px rgba(20,25,20,.2)); }
 
-  /* 12 Tak */
-  .slut .flade { object-position:50% 50%; }
-  .slut::before { content:''; position:absolute; inset:0; z-index:1; background:linear-gradient(180deg, rgba(6,10,4,.28) 0%, rgba(6,10,4,0) 34%, rgba(6,10,4,0) 50%, rgba(6,10,4,.62) 100%); }
-  .slut .stage { z-index:2; }
-  .slut .nederst { bottom:130px; }
-  .slut .bare { font-size:26px; line-height:1.5; margin-top:26px; }
-  .slut .kontakt { display:flex; gap:56px; font-size:26px; line-height:1.5; margin-top:26px; }
+  /* 12 Kontakt */
+  .slut .stage { display:grid; grid-template-columns:580px 560px; column-gap:200px; align-items:center; justify-content:center; }
+  .slut .logoer .gs { filter:none; }
+  .slut .bare { font-size:26px; line-height:1.5; margin-top:64px; }
+  .slut .kontakt { display:flex; flex-direction:column; align-items:flex-start; gap:4px; font-size:26px; line-height:1.5; margin-top:28px; }
   .slut a { color:inherit; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:6px; }
+  .slut .foto { width:560px; height:720px; object-fit:cover; border-radius:14px; }
 
   /* Pilen ned til næste slide */
   .pil { position:absolute; z-index:3; left:50%; bottom:32px; width:52px; height:52px; margin-left:-26px; border:0; border-radius:50%; background:rgba(11,11,10,.06); color:inherit; cursor:pointer; display:grid; place-items:center; transition:background .2s; }
@@ -108,7 +107,7 @@
   @media (max-aspect-ratio:1/1) {
     html { scroll-snap-type:none; }
     .slide { height:auto; }
-    .stage, .brev .stage, .serien .stage, .maaned .stage, .app .stage { position:relative; left:0; top:0; width:auto; height:auto; max-width:620px; margin:0 auto; transform:none; display:block; padding:72px 24px; }
+    .stage, .brev .stage, .serien .stage, .maaned .stage, .app .stage, .slut .stage { position:relative; left:0; top:0; width:auto; height:auto; max-width:620px; margin:0 auto; transform:none; display:block; padding:72px 24px; }
     h2 { font-size:40px; letter-spacing:-1.4px; }
     .dato, .brod, .brev .tekst, .praemie p, .marts .hvad { font-size:18px; }
     .dato { margin-top:10px; } .brod { margin-top:22px; }
@@ -119,7 +118,7 @@
     .forside .stage > * { left:24px; }
     .logoer { top:32px; gap:18px; } .logoer .gs { height:19px; } .logoer .ge { height:42px; }
     .forside h1 { font-size:44px; letter-spacing:-1.5px; bottom:92px; } .forside .fra { font-size:17px; bottom:44px; }
-    .slut .flade { object-position:88% 50%; } .slut .nederst { bottom:44px; right:24px; } .slut .bare, .slut .kontakt { font-size:18px; margin-top:16px; } .slut .kontakt { flex-direction:column; gap:4px; }
+    .slut .stage { display:block; } .slut .bare, .slut .kontakt { font-size:18px; } .slut .bare { margin-top:36px; } .slut .kontakt { margin-top:18px; } .slut .foto { width:100%; height:auto; aspect-ratio:7/9; margin-top:48px; }
     .brev .tekst { gap:18px; } .brev .hej { font-size:32px; }
     .brev .foto { width:100%; height:auto; aspect-ratio:4/5; margin-top:48px; }
     .serien .afgift { font-size:18px; }
@@ -156,7 +155,7 @@
     <p>Tak for en god snak i torsdags. Her er mit forslag til, hvordan vi kan gribe det an :)</p>
     <p>Vi vil mægtig gerne lave en hel serie med jer, én challenge om måneden fra januar til april. De første to spiller man i simulatoren, i marts tæller alle runder, og i april skal vi ud på banen igen.</p>
     <p>Præmierne er gavekort, ligesom du foreslog, så der er ikke noget, der skal pakkes og sendes. I marts køber vi selv et større gavekort hos jer til en ny driver, lige inden sæsonen starter.</p>
-    <p>Vi sætter det hele op i appen, og bagest kan du se, hvordan det ser ud. I får også en tekst og et banner til jeres nyhedsbrev.</p>
+    <p>I får også en tekst og et banner til jeres nyhedsbrev.</p>
     <p>Datoer, opgaver og beløb er mit bud, så sig endelig til, hvis noget skal være anderledes.</p>
     <p>Michel</p>
   </div>
@@ -227,13 +226,13 @@
   <img class="tlf" src="images/golfexperten-2027/app-runder.webp" alt="Runderne på challengens side">
   <div class="tekst"><h2>Runderne, der tæller</h2><p class="brod">Når nogen har klaret opgaven, dukker runden op på challengens side, så alle kan følge med.</p><p class="brod">Når challengen er slut, trækker vi vinderen. I får at vide, hvor mange der var med, og hvor mange der trykkede videre til jer.</p></div>
 </div></section>
-<section class="slide forside slut"><img class="flade" src="images/golfexperten-2027/slut.webp" alt="To golfere på et teested ved vandet"><div class="stage">
-  <div class="logoer"><img class="gs" src="images/golfexperten-2027/logo.svg" alt="Golfsocial"><img class="ge" src="images/golfexperten-2027/golfexperten-logo.svg" alt="Golfexperten"></div>
-  <div class="nederst">
-    <h1>Tak, Kim</h1>
+<section class="slide slut"><div class="stage">
+  <div class="tekst">
+    <div class="logoer"><img class="gs" src="images/golfexperten-2027/logo.svg" alt="Golfsocial"><img class="ge" src="images/golfexperten-2027/golfexperten-logo.svg" alt="Golfexperten"></div>
     <p class="bare">Bare skriv eller ring, hvis du har spørgsmål.</p>
     <p class="kontakt"><span>Michel Samucha</span><a href="mailto:hello@golfsocial.club">hello@golfsocial.club</a><a href="https://golfsocial.club">golfsocial.club</a></p>
   </div>
+  <img class="foto" src="images/golfexperten-2027/kontakt.webp" alt="To golfere på green. Den ene putter, den anden går forbi med armene i vejret">
 </div></section>
 <script>
   // Skalerer lærredet til vinduet, og piletasterne bladrer
