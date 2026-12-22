@@ -2,9 +2,8 @@
    Appen opens a panel with the parts of the app, Fra banen and Om os are plain links, Hent appen is the pill.
    The HTML is written into every page by website-work/landing/menu.py. The social links live in the footer. */
 .masthead { position: relative; z-index: 30; }
-.nav { display: flex; align-items: center; gap: 3.6rem; }
+.nav { position: relative; display: flex; align-items: center; gap: 3.6rem; }
 .nav__body { display: flex; align-items: center; gap: 3.6rem; }
-.nav__group { position: relative; }
 .nav__link {
   display: inline-flex;
   align-items: center;
@@ -46,12 +45,11 @@
 .nav__panel {
   position: absolute;
   top: calc(100% + 1.2rem);
-  right: -33rem;
-  width: 94rem;
+  right: 0;
   display: grid;
-  grid-template-columns: 40rem 1fr;
-  gap: 2rem;
-  padding: 1.4rem;
+  grid-template-columns: repeat(3, auto);
+  gap: 2.4rem;
+  padding: 3rem 2.4rem 2.4rem;
   border-radius: 2.6rem;
   background: var(--white);
   box-shadow: 0 3rem 7rem rgba(16, 36, 31, 0.16), 0 0.4rem 1.4rem rgba(16, 36, 31, 0.07);
@@ -63,23 +61,15 @@
 /* keeps the panel open while the pointer crosses the gap */
 .nav__panel::before { content: ""; position: absolute; left: 0; right: 0; top: -1.4rem; height: 1.4rem; }
 .nav__group.is-open .nav__panel { visibility: visible; opacity: 1; transform: none; transition-delay: 0s; }
-.nav__list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; align-content: center; gap: 0.6rem; }
-/* the photo follows the item under the pointer; menu.js adds the pictures the first time the menu opens */
-.nav__photo { position: relative; display: block; aspect-ratio: 4 / 4.7; border-radius: 1.8rem; overflow: hidden; background: #10241f; }
-.nav__shot { position: absolute; inset: 0; opacity: 0; transition: opacity 0.3s var(--ease); }
-.nav__shot.is-on { opacity: 1; }
-.nav__back { width: 100%; height: 100%; object-fit: cover; }
-.nav__shot::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(9, 22, 18, 0.12) 40%, rgba(9, 22, 18, 0.78)); }
-/* a real piece of the app on top of the photo */
-.nav__ui { position: absolute; z-index: 1; left: 50%; top: calc(50% - 2.4rem); width: 86%; max-height: 80%; object-fit: cover; object-position: top; border-radius: 1.6rem; box-shadow: 0 1.8rem 4rem rgba(5, 14, 11, 0.38); transform: translate(-50%, calc(-50% + 1.4rem)); transition: transform 0.55s var(--ease-out); }
-.nav__shot.is-on .nav__ui { transform: translate(-50%, -50%); }
-.nav__cap { position: absolute; z-index: 1; left: 2.2rem; right: 2.2rem; bottom: 2rem; color: #fcfbf8; font-size: 1.7rem; line-height: 2.2rem; text-wrap: balance; }
-.nav__cap b { display: none; }
-.nav__item { position: relative; display: block; padding: 2.2rem 1.8rem; border-radius: 1.6rem; transition: background-color 0.18s var(--ease); }
-.nav__item:hover, .nav__item[aria-current] { background: #f3f5f3; }
-.nav__name { display: block; font-weight: 500; font-size: 2.2rem; line-height: 2.8rem; letter-spacing: -0.05rem; color: var(--black); }
-/* shown on the photo instead; stays here for screen readers */
-.nav__what { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* text only, in three groups; an arrow slides in on the one you point at */
+.nav__col { min-width: 25rem; }
+.nav__head { padding: 0 1.4rem; margin-bottom: 0.8rem; font-size: 1.5rem; line-height: 2rem; color: #5b6562; }
+.nav__list { list-style: none; }
+.nav__item { display: flex; align-items: center; justify-content: space-between; gap: 1.6rem; padding: 1.1rem 1.4rem; border-radius: 1.2rem; white-space: nowrap; transition: background-color 0.18s var(--ease); }
+.nav__name { font-weight: 500; font-size: 2.1rem; line-height: 2.8rem; letter-spacing: -0.05rem; color: var(--black); }
+.nav__item svg { flex: none; width: 1.9rem; height: 1.9rem; fill: none; stroke: var(--accent); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; opacity: 0; transform: translateX(-0.8rem); transition: opacity 0.18s var(--ease), transform 0.28s var(--ease-out); }
+.nav__item:hover, .nav__item:focus-visible, .nav__item[aria-current] { background: #f0f4f1; }
+.nav__item:hover svg, .nav__item:focus-visible svg { opacity: 1; transform: none; }
 
 @media (max-width: 1024px) {
   .nav, .nav__body { gap: 1.4rem; }
@@ -120,18 +110,15 @@
   .nav.is-open .nav__body { visibility: visible; opacity: 1; transform: none; transition-delay: 0s; }
   .nav__link { padding: 1.3rem 1.4rem; font-size: 2rem; }
   .nav__body > .nav__link { border-top: 0.1rem solid rgba(0, 0, 0, 0.09); }
-  /* on a phone: the first item as a photo on top, then the rest in two columns */
+  /* on a phone: the same three groups under each other */
+  .nav { position: static; }
   .nav__group > .nav__link { display: none; }
-  .nav__panel { display: block; position: static; width: auto; padding: 0 0 1rem; border-radius: 0; box-shadow: none; visibility: inherit; opacity: 1; transform: none; transition: none; }
-  .nav__photo { aspect-ratio: 16 / 10; margin-bottom: 0.8rem; border-radius: 1.6rem; }
-  .nav__shot::after { background: linear-gradient(75deg, rgba(9, 22, 18, 0.82) 30%, rgba(9, 22, 18, 0.1)); }
-  .nav__ui, .nav__shot.is-on .nav__ui { left: auto; right: 1.6rem; top: 1.8rem; width: 53%; max-height: none; border-radius: 1.2rem; transform: none; }
-  .nav__cap { left: 1.6rem; right: 60%; bottom: 1.5rem; font-size: 1.4rem; line-height: 1.8rem; }
-  .nav__cap b { display: block; font-weight: 500; font-size: 2.2rem; line-height: 2.7rem; letter-spacing: -0.04rem; }
-  .nav__list { gap: 0; }
-  .nav__list li:first-child { display: none; }
-  .nav__item { padding: 1.1rem 1.4rem; border-radius: 1.2rem; }
-  .nav__name { font-size: 1.8rem; line-height: 2.4rem; letter-spacing: -0.03rem; }
+  .nav__panel { display: block; position: static; padding: 0.4rem 0 1rem; border-radius: 0; box-shadow: none; visibility: inherit; opacity: 1; transform: none; transition: none; }
+  .nav__col { min-width: 0; }
+  .nav__col + .nav__col { margin-top: 1.4rem; }
+  .nav__head { margin-bottom: 0.2rem; font-size: 1.4rem; }
+  .nav__item { padding: 0.8rem 1.4rem; }
+  .nav__name { font-size: 2rem; line-height: 2.6rem; }
 }
 /* a tablet: same menu, but a card under the button instead of the full width */
 @media (min-width: 601px) and (max-width: 1024px) {

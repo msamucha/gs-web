@@ -106,7 +106,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" />
   <link rel="stylesheet" href="styles.css?v=22-12m" />
-  <link rel="stylesheet" href="menu.css?v=5" />
+  <link rel="stylesheet" href="menu.css?v=7" />
 </head>
 <body>
 
@@ -120,17 +120,29 @@
         <div class="nav__group">
           <button class="nav__link" type="button" aria-expanded="false" aria-controls="menu-app"><span data-da="Appen" data-en="The app">Appen</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5l7 7 7-7"/></svg></button>
           <div class="nav__panel" id="menu-app">
-            <a class="nav__photo" href="/golf-med-vennerne" tabindex="-1" aria-hidden="true"><span class="nav__cap"><b></b><span></span></span></a>
-            <ul class="nav__list">
-            <li><a class="nav__item" href="/golf-med-vennerne" data-foto="makkere"><span class="nav__name" data-da="Med vennerne" data-en="With your friends">Med vennerne</span><span class="nav__what" data-da="Runder, kommentarer og hvem der fører" data-en="Rounds, comments and who is leading">Runder, kommentarer og hvem der fører</span></a></li>
-            <li><a class="nav__item" href="/live-score-og-leaderboard" data-foto="live"><span class="nav__name" data-da="Live score" data-en="Live score">Live score</span><span class="nav__what" data-da="Følg stillingen hul for hul" data-en="Follow the standings hole by hole">Følg stillingen hul for hul</span></a></li>
-            <li><a class="nav__item" href="/scan-dit-scorekort" data-foto="scan"><span class="nav__name" data-da="Scan dit scorekort" data-en="Scan your scorecard">Scan dit scorekort</span><span class="nav__what" data-da="Tag et billede i stedet for at taste" data-en="Take a photo instead of typing">Tag et billede i stedet for at taste</span></a></li>
-            <li><a class="nav__item" href="/grupper" data-foto="grupper"><span class="nav__name" data-da="Grupper" data-en="Groups">Grupper</span><span class="nav__what" data-da="Saml dem, du spiller med" data-en="Gather the people you play with">Saml dem, du spiller med</span></a></li>
-            <li><a class="nav__item" href="/registrer-din-runde-til-dgu-handicappet" data-foto="dgu"><span class="nav__name" data-da="Runder til DGU" data-en="Rounds to the DGU">Runder til DGU</span><span class="nav__what" data-da="Registrer runden til dit handicap" data-en="Register the round to your handicap">Registrer runden til dit handicap</span></a></li>
-            <li><a class="nav__item" href="/se-dine-runder-og-din-udvikling" data-foto="udvikling"><span class="nav__name" data-da="Din udvikling" data-en="Your development">Din udvikling</span><span class="nav__what" data-da="Handicap og runder over tid" data-en="Handicap and rounds over time">Handicap og runder over tid</span></a></li>
-            <li><a class="nav__item" href="/log-dine-runder-fra-golfsimulatoren" data-foto="indendoers"><span class="nav__name" data-da="Indendørs golf" data-en="Indoor golf">Indendørs golf</span><span class="nav__what" data-da="Gem runden fra simulatoren" data-en="Save the round from the simulator">Gem runden fra simulatoren</span></a></li>
-            <li><a class="nav__item" href="/pay-and-play" data-foto="payplay"><span class="nav__name" data-da="Pay &amp; Play" data-en="Pay &amp; Play">Pay &amp; Play</span><span class="nav__what" data-da="Spil med vennerne uden handicap" data-en="Play with friends without a handicap">Spil med vennerne uden handicap</span></a></li>
-          </ul></div>
+            <div class="nav__col">
+              <p class="nav__head" id="menu-venner" data-da="Dine venner" data-en="Your friends">Dine venner</p>
+              <ul class="nav__list" aria-labelledby="menu-venner">
+                <li><a class="nav__item" href="/golf-med-vennerne"><span class="nav__name" data-da="Med vennerne" data-en="With your friends">Med vennerne</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+                <li><a class="nav__item" href="/grupper"><span class="nav__name" data-da="Grupper" data-en="Groups">Grupper</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+              </ul>
+            </div>
+            <div class="nav__col">
+              <p class="nav__head" id="menu-spil" data-da="Når du spiller" data-en="When you play">Når du spiller</p>
+              <ul class="nav__list" aria-labelledby="menu-spil">
+                <li><a class="nav__item" href="/live-score-og-leaderboard"><span class="nav__name" data-da="Live score" data-en="Live score">Live score</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+                <li><a class="nav__item" href="/log-dine-runder-fra-golfsimulatoren"><span class="nav__name" data-da="Indendørs golf" data-en="Indoor golf">Indendørs golf</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+                <li><a class="nav__item" href="/pay-and-play"><span class="nav__name" data-da="Pay &amp; Play" data-en="Pay &amp; Play">Pay &amp; Play</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+              </ul>
+            </div>
+            <div class="nav__col">
+              <p class="nav__head" id="menu-runder" data-da="Dine runder" data-en="Your rounds">Dine runder</p>
+              <ul class="nav__list" aria-labelledby="menu-runder">
+                <li><a class="nav__item" href="/scan-dit-scorekort"><span class="nav__name" data-da="Scan dit scorekort" data-en="Scan your scorecard">Scan dit scorekort</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+                <li><a class="nav__item" href="/registrer-din-runde-til-dgu-handicappet"><span class="nav__name" data-da="Runder til DGU" data-en="Rounds to the DGU">Runder til DGU</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+                <li><a class="nav__item" href="/se-dine-runder-og-din-udvikling"><span class="nav__name" data-da="Din udvikling" data-en="Your development">Din udvikling</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+              </ul>
+            </div></div>
         </div>
         <a class="nav__link" href="/alle-artikler" data-da="Fra banen" data-en="From the course">Fra banen</a>
         <a class="nav__link" href="/om-os" data-da="Om os" data-en="About us">Om os</a>
@@ -423,6 +435,6 @@
   </footer>
 
   <script src="script.js?v=13"></script>
-  <script src="menu.js?v=5"></script>
+  <script src="menu.js?v=7"></script>
 </body>
 </html>
