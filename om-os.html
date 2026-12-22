@@ -108,42 +108,39 @@
   </header>
 
   <main class="lp">
-  <!-- ════════════════════ 1 · HERO : the headline over a photo of a putt that went in ════════════════════ -->
-  <section class="om-hero">
-    <div class="om-hero__text">
-      <h1 class="om-hero__title" data-da="Golf er bedre sammen" data-en="Golf is better together">Golf er bedre sammen</h1>
-      <p class="lp-hero__lead" data-da="Golfsocial er en dansk app til dig og dem, du spiller med." data-en="Golfsocial is a Danish app for you and the people you play with.">Golfsocial er en dansk app til dig og dem, du spiller med.</p>
+  <!-- ════════════════════ 1 · HERO : friends on a green, with the comment and the birdie list ════════════════════ -->
+  <section class="lp-hero">
+    <div class="lp-hero__text">
+      <p class="lp-eyebrow" data-da="Om os" data-en="About us">Om os</p>
+      <h1 class="lp-hero__title" data-da="Golf er bedre sammen" data-en="Golf is better together">Golf er bedre sammen</h1>
+      <p class="lp-hero__lead" data-da="Vi laver Golfsocial, fordi det bedste ved golf er dem, du spiller med. Appen samler runderne, stillingen og snakken ét sted." data-en="We make Golfsocial because the best thing about golf is the people you play with. The app keeps the rounds, the standings and the talk in one place.">Vi laver Golfsocial, fordi det bedste ved golf er dem, du spiller med. Appen samler runderne, stillingen og snakken ét sted.</p>
+      <div class="lp-hero__cta"><a class="lp-pill" href="/hent?c=web_om_os"><span data-da="Hent Golfsocial" data-en="Get Golfsocial">Hent Golfsocial</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="lp-link" href="mailto:hello@golfsocial.club" data-da="Skriv til os" data-en="Write to us">Skriv til os</a></div>
     </div>
-    <figure class="om-hero__photo"><img fetchpriority="high" src="images/social-jubel.webp" width="1800" height="1140" alt="A golfer throws his arms in the air on the green while his friend putts" /></figure>
-  </section>
-
-  <!-- ════════════════════ 2 · WHY : one sentence, and what we mean by it ════════════════════ -->
-  <section class="om-why">
-    <h2 class="om-why__title" data-da="Vi laver Golfsocial, fordi det bedste ved golf er dem, du spiller med." data-en="We make Golfsocial because the best thing about golf is the people you play with.">Vi laver Golfsocial, fordi det bedste ved golf er dem, du spiller med.</h2>
-    <div class="om-why__row">
-      <figure class="om-why__item"><img loading="lazy" decoding="async" src="images/om-makkere.webp" width="1100" height="1373" alt="Two friends walking up a fairway with their trolleys on an autumn day" /><figcaption data-da="Stillingen i gruppen" data-en="The standings in the group">Stillingen i gruppen</figcaption></figure>
-      <figure class="om-why__item"><img loading="lazy" decoding="async" src="images/om-sving.webp" width="1100" height="1373" alt="A golfer in a green polo getting ready to swing, standing on a rock in the rough" /><figcaption data-da="Drillerierne bagefter" data-en="The teasing afterwards">Drillerierne bagefter</figcaption></figure>
-      <figure class="om-why__item"><img loading="lazy" decoding="async" src="images/om-vej.webp" width="1100" height="1373" alt="Friends walking to the next tee with their golf bags in low sun" /><figcaption data-da="Og omkampen næste lørdag" data-en="And the rematch next Saturday">Og omkampen næste lørdag</figcaption></figure>
+    <div class="lp-stage lp-stage--photo">
+      <figure class="lp-photo"><img fetchpriority="high" src="images/om-jubel.webp" width="1000" height="1565" alt="A golfer throws his arms in the air on the green" /></figure>
+      <figure class="lp-float lp-float--near lp-ph__note"><span class="lp-float__in"><img src="images/lp-venner-kommentar.webp" width="1290" height="276" alt="Notification in Golfsocial: Mikkel Andersen comments on your round" /></span></figure>
+      <figure class="lp-float lp-float--near lp-ph__board"><span class="lp-float__in"><img src="images/lp-udv-birdies.webp" width="1044" height="909" alt="Flest birdies i år in Golfsocial: Josh first with 18, then Igor 15, Poul 14, Mikkel 12 and Frank 11" /></span></figure>
     </div>
   </section>
 
-  <!-- ════════════════════ 3 · WHAT WE STICK TO : three words on the green plane ════════════════════ -->
-  <section class="om-tre">
-    <div class="om-tre__row"><h2 class="om-tre__word" data-da="Gratis" data-en="Free">Gratis</h2><p class="om-tre__p" data-da="Runder, grupper og live score koster ikke noget." data-en="Rounds, groups and live score cost nothing.">Runder, grupper og live score koster ikke noget.</p></div>
-    <div class="om-tre__row"><h2 class="om-tre__word" data-da="Officielt" data-en="Official">Officielt</h2><p class="om-tre__p" data-da="Appen er forbundet med Dansk Golf Union, så din runde kan tælle med i dit handicap." data-en="The app is connected to the Danish Golf Union, so your round can count towards your handicap.">Appen er forbundet med Dansk Golf Union, så din runde kan tælle med i dit handicap.</p></div>
-    <div class="om-tre__row"><h2 class="om-tre__word" data-da="For alle" data-en="For everyone">For alle</h2><p class="om-tre__p" data-da="Spil med, uanset om du har handicap, er medlem af en klub eller lige er begyndt." data-en="Join in whether you have a handicap, belong to a club or have only just started.">Spil med, uanset om du har handicap, er medlem af en klub eller lige er begyndt.</p></div>
+  <!-- ════════════════════ 2 · WHAT WE STICK TO : one per line ════════════════════ -->
+  <section class="lp-facts">
+    <div class="lp-facts__head"><h2 class="lp-facts__title" data-da="Det holder vi fast i" data-en="What we stick to">Det holder vi fast i</h2></div>
+    <dl class="lp-facts__list">
+      <div class="lp-facts__row"><dt data-da="Gratis" data-en="Free">Gratis</dt><dd data-da="Runder, grupper og live score koster ikke noget." data-en="Rounds, groups and live score cost nothing.">Runder, grupper og live score koster ikke noget.</dd></div>
+      <div class="lp-facts__row"><dt data-da="Officielt" data-en="Official">Officielt</dt><dd data-da="Appen er forbundet med Dansk Golf Union, så din runde kan tælle med i dit handicap." data-en="The app is connected to the Danish Golf Union, so your round can count towards your handicap.">Appen er forbundet med Dansk Golf Union, så din runde kan tælle med i dit handicap.</dd></div>
+      <div class="lp-facts__row"><dt data-da="For alle" data-en="For everyone">For alle</dt><dd data-da="Du kan være med uden handicap og uden at være medlem af en klub." data-en="You can join in without a handicap and without being a member of a club.">Du kan være med uden handicap og uden at være medlem af en klub.</dd></div>
+      <div class="lp-facts__row"><dt data-da="Dansk" data-en="Danish">Dansk</dt><dd data-da="Golfsocial er bygget og designet i København." data-en="Golfsocial is built and designed in Copenhagen.">Golfsocial er bygget og designet i København.</dd></div>
+    </dl>
   </section>
 
-  <!-- ════════════════════ 4 · WHO : the founder ════════════════════ -->
+  <!-- ════════════════════ 3 · THE NUMBER ════════════════════ -->
   <section class="lp-proof">
-    <figure class="lp-proof__photo"><img loading="lazy" decoding="async" src="images/michel-samucha.webp" width="1400" height="1621" alt="Michel Samucha, founder of Golfsocial, at Monte-Carlo Golf Club" /></figure>
+    <figure class="lp-proof__photo"><img loading="lazy" decoding="async" src="images/lp-pp-foto.webp" width="1400" height="1750" alt="Two friends walking up a fairway with their trolleys on an autumn morning" /></figure>
     <div class="lp-proof__text">
-      <h2 class="lp-proof__title" data-da="Et lille hold, der selv spiller" data-en="A small team who play themselves">Et lille hold, der selv spiller</h2>
-      <p class="lp-proof__p" data-da="Michel Samucha har stiftet Golfsocial. Vi holder til i København, og vi læser alt, hvad I skriver til os." data-en="Michel Samucha founded Golfsocial. We are based in Copenhagen, and we read everything you write to us.">Michel Samucha har stiftet Golfsocial. Vi holder til i København, og vi læser alt, hvad I skriver til os.</p>
-      <div class="lp-proof__cta">
-        <a class="lp-pill" href="mailto:hello@golfsocial.club"><span data-da="Skriv til os" data-en="Write to us">Skriv til os</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="lp-link" href="/michel-samucha" data-da="Mød Michel" data-en="Meet Michel">Mød Michel</a>
-      </div>
+      <h2 class="lp-proof__title" data-da="Omkring 600 golfere har logget næsten 800 runder i Golfsocial." data-en="About 600 golfers have logged almost 800 rounds in Golfsocial.">Omkring 600 golfere har logget næsten 800 runder i Golfsocial.</h2>
+      <p class="lp-proof__p" data-da="Har du en idé, eller driller noget, så skriv til os. Vi læser det hele." data-en="If you have an idea, or something is not working, write to us. We read everything.">Har du en idé, eller driller noget, så skriv til os. Vi læser det hele.</p>
+      <div class="lp-proof__cta"><a class="lp-pill" href="mailto:hello@golfsocial.club"><span data-da="Skriv til os" data-en="Write to us">Skriv til os</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
   </section>
   </main>
