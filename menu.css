@@ -116,6 +116,7 @@
 }
 /* a tablet: same menu, but a card under the button instead of the full width */
 @media (min-width: 601px) and (max-width: 1024px) {
+  .masthead { padding-left: var(--gut-wide); padding-right: var(--gut-wide); }
   .nav__body { left: auto; right: var(--gut-wide); width: 40rem; }
 }
 @media (prefers-reduced-motion: reduce) { .nav *, .nav { transition: none; } }
