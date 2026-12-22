@@ -46,10 +46,10 @@
 .nav__panel {
   position: absolute;
   top: calc(100% + 1.2rem);
-  right: -31rem;
-  width: 88rem;
+  right: -33rem;
+  width: 94rem;
   display: grid;
-  grid-template-columns: 34rem 1fr;
+  grid-template-columns: 40rem 1fr;
   gap: 2rem;
   padding: 1.4rem;
   border-radius: 2.6rem;
@@ -65,10 +65,14 @@
 .nav__group.is-open .nav__panel { visibility: visible; opacity: 1; transform: none; transition-delay: 0s; }
 .nav__list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; align-content: center; gap: 0.6rem; }
 /* the photo follows the item under the pointer; menu.js adds the pictures the first time the menu opens */
-.nav__photo { position: relative; display: block; aspect-ratio: 4 / 5; border-radius: 1.8rem; overflow: hidden; background: #10241f; }
-.nav__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.04); transition: opacity 0.35s var(--ease), transform 0.9s var(--ease-out); }
-.nav__photo img.is-on { opacity: 1; transform: none; }
-.nav__photo::after { content: ""; position: absolute; inset: 45% 0 0; background: linear-gradient(rgba(9, 22, 18, 0), rgba(9, 22, 18, 0.72)); }
+.nav__photo { position: relative; display: block; aspect-ratio: 4 / 4.7; border-radius: 1.8rem; overflow: hidden; background: #10241f; }
+.nav__shot { position: absolute; inset: 0; opacity: 0; transition: opacity 0.3s var(--ease); }
+.nav__shot.is-on { opacity: 1; }
+.nav__back { width: 100%; height: 100%; object-fit: cover; }
+.nav__shot::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(9, 22, 18, 0.12) 40%, rgba(9, 22, 18, 0.78)); }
+/* a real piece of the app on top of the photo */
+.nav__ui { position: absolute; z-index: 1; left: 50%; top: calc(50% - 2.4rem); width: 86%; max-height: 80%; object-fit: cover; object-position: top; border-radius: 1.6rem; box-shadow: 0 1.8rem 4rem rgba(5, 14, 11, 0.38); transform: translate(-50%, calc(-50% + 1.4rem)); transition: transform 0.55s var(--ease-out); }
+.nav__shot.is-on .nav__ui { transform: translate(-50%, -50%); }
 .nav__cap { position: absolute; z-index: 1; left: 2.2rem; right: 2.2rem; bottom: 2rem; color: #fcfbf8; font-size: 1.7rem; line-height: 2.2rem; text-wrap: balance; }
 .nav__cap b { display: none; }
 .nav__item { position: relative; display: block; padding: 2.2rem 1.8rem; border-radius: 1.6rem; transition: background-color 0.18s var(--ease); }
@@ -120,8 +124,9 @@
   .nav__group > .nav__link { display: none; }
   .nav__panel { display: block; position: static; width: auto; padding: 0 0 1rem; border-radius: 0; box-shadow: none; visibility: inherit; opacity: 1; transform: none; transition: none; }
   .nav__photo { aspect-ratio: 16 / 10; margin-bottom: 0.8rem; border-radius: 1.6rem; }
-  .nav__photo img { object-position: 50% 28%; }
-  .nav__cap { left: 1.6rem; right: 1.6rem; bottom: 1.4rem; font-size: 1.5rem; line-height: 2rem; }
+  .nav__shot::after { background: linear-gradient(75deg, rgba(9, 22, 18, 0.82) 30%, rgba(9, 22, 18, 0.1)); }
+  .nav__ui, .nav__shot.is-on .nav__ui { left: auto; right: 1.6rem; top: 1.8rem; width: 53%; max-height: none; border-radius: 1.2rem; transform: none; }
+  .nav__cap { left: 1.6rem; right: 60%; bottom: 1.5rem; font-size: 1.4rem; line-height: 1.8rem; }
   .nav__cap b { display: block; font-weight: 500; font-size: 2.2rem; line-height: 2.7rem; letter-spacing: -0.04rem; }
   .nav__list { gap: 0; }
   .nav__list li:first-child { display: none; }

@@ -11,7 +11,13 @@
   var photo = nav.querySelector('.nav__photo');
   var items = group.querySelectorAll('.nav__item[data-foto]'), pics = {}, loaded = false;
   function load(name) {
-    if (!pics[name]) { var i = pics[name] = new Image(); i.alt = ''; i.src = 'images/menu-' + name + '.webp'; photo.insertBefore(i, photo.firstChild); }
+    if (!pics[name]) {
+      var shot = pics[name] = document.createElement('span');
+      shot.className = 'nav__shot';
+      shot.innerHTML = '<img class="nav__back" alt="" src="images/menu-bag-' + name + '.webp"><img class="nav__ui" alt="" src="images/menu-ui-' + name + '.webp">';
+      photo.insertBefore(shot, photo.firstChild);
+      shot.offsetWidth; /* so the first one fades in too */
+    }
     return pics[name];
   }
   function show(item) {
