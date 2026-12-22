@@ -88,8 +88,8 @@
   }
   .nav__burger svg { width: 2.6rem; height: 2.6rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }
   .nav__burger path { transition: transform 0.25s var(--ease-out); transform-origin: 12px 12px; }
-  .nav__burger[aria-expanded="true"] path:first-child { transform: translateY(3.5px) rotate(45deg); }
-  .nav__burger[aria-expanded="true"] path:last-child { transform: translateY(-3.5px) rotate(-45deg); }
+  .nav__burger[aria-expanded="true"] path:first-child { transform: rotate(45deg) translateY(3.5px); }
+  .nav__burger[aria-expanded="true"] path:last-child { transform: rotate(-45deg) translateY(-3.5px); }
   .nav__body {
     position: absolute;
     top: calc(100% + 1rem);
