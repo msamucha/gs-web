@@ -1178,3 +1178,29 @@
   .lp-pp__cam { top: 9rem; width: 20rem; }
   .lp-pp__cam .lp-float__in { border-radius: 2.2rem; }
 }
+
+/* ════════════════════ PAGE : golf with your friends ════════════════════ */
+.lp-stage--so { height: 66rem; }
+.lp-so__film { top: 0; right: 0; width: 48rem; }
+.lp-so__film .lp-float__in, .lp-so__list .lp-float__in { border-radius: 2.4rem; }
+/* low on the photo, so the name, the score and the text of the round stay readable */
+.lp-so__list { top: 35rem; left: -4rem; width: 29rem; }
+.js .lp-so__film { animation: lpRise 0.95s var(--ease-out) 0.1s both; }
+.js .lp-so__list { animation: lpLand 0.7s var(--ease-out) 0.8s both; }
+.lp-moment__visual--so { height: 70rem; }
+.lp-so__a { top: 0; left: 0; width: 36rem; }
+.lp-so__b { top: 19rem; left: 28rem; width: 36rem; }
+.lp-so__c { top: 39rem; left: 4rem; width: 34rem; }
+@media (max-width: 600px) {
+  .lp-stage--so { height: 42rem; }
+  .lp-so__film { width: 100%; }
+  .lp-stage .lp-so__list { display: none; }
+  .lp-moment__visual--so { height: 46rem; }
+  .lp-so__a { width: 23rem; }
+  .lp-so__b { top: 13rem; left: auto; right: 0; width: 23rem; }
+  .lp-so__c { top: 26rem; left: 1rem; width: 22rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .js .lp-so__film, .js .lp-so__list { animation: none; }
+  .lp-so__film .lp-film__v { display: none; }
+}

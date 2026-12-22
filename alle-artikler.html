@@ -17,21 +17,21 @@
     gtag('js', new Date());
     gtag('config', 'G-XEBPZS1TT2');
   </script>
-  <title>Alle artikler · Golfsocial</title>
-  <meta name="description" content="Alle Golfsocials guides, noter og historier ét sted, fra handicap og regler til stats, fitness og det sociale spil. Find rundt og læs mellem runderne." />
+  <title>Fra banen: guides og artikler om golf · Golfsocial</title>
+  <meta name="description" content="Guides og historier om golf med vennerne: pay and play, regler, handicap, spilleformer og indendørs golf." />
   <link rel="canonical" href="https://golfsocial.club/alle-artikler" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Golfsocial" />
   <meta property="og:locale" content="da_DK" />
-  <meta property="og:title" content="Alle artikler · Golfsocial" />
-  <meta property="og:description" content="Alle Golfsocials guides, noter og historier ét sted, fra handicap til udstyr." />
+  <meta property="og:title" content="Fra banen · Golfsocial" />
+  <meta property="og:description" content="Guides og historier om golf med vennerne: pay and play, regler, handicap, spilleformer og indendørs golf." />
   <meta property="og:url" content="https://golfsocial.club/alle-artikler" />
   <meta property="og:image" content="https://golfsocial.club/images/og-home.jpg" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "name": "Alle artikler",
+    "name": "Fra banen",
     "url": "https://golfsocial.club/alle-artikler",
     "inLanguage": "da-DK",
     "isPartOf": { "@type": "WebSite", "name": "Golfsocial", "url": "https://golfsocial.club/" },
@@ -42,6 +42,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" />
   <link rel="stylesheet" href="styles.css?v=27-11d" />
+  <link rel="stylesheet" href="menu.css?v=10" />
+  <link rel="stylesheet" href="fra-banen.css?v=3" />
 </head>
 <body>
 
@@ -49,386 +51,105 @@
     <a class="masthead__brand" href="/" aria-label="Golfsocial">
       <img class="masthead__logo" src="images/logo.svg" alt="Golfsocial" />
     </a>
-    <nav class="masthead__nav" aria-label="Top">
-      <a class="masthead__social" href="https://instagram.com/golfsocial_club" target="_blank" rel="noopener" aria-label="Instagram">
-        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.7"/>
-          <circle cx="12" cy="12" r="3.8" stroke="currentColor" stroke-width="1.7"/>
-          <circle cx="17" cy="7" r="1.05" fill="currentColor"/>
-        </svg>
-      </a>
-      <a class="masthead__social" href="https://www.facebook.com/1107518079119264" target="_blank" rel="noopener" aria-label="Facebook">
-        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.7"/>
-          <path d="M12.3 16.6V10.2c0-1.3.8-2.1 2.1-2.1h.5M10.1 11.8h4.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </a>
-      <a class="masthead__social" href="https://www.linkedin.com/company/golfsocial" target="_blank" rel="noopener" aria-label="LinkedIn">
-        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <rect x="3.5" y="3.5" width="17" height="17" rx="4" stroke="currentColor" stroke-width="1.7"/>
-          <path d="M7.4 10.6v6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
-          <circle cx="7.4" cy="7.9" r="0.6" fill="currentColor"/>
-          <path d="M11.1 16.6v-6m0 2.5c0-1.6 1-2.5 2.3-2.5 1.2 0 2.1.9 2.1 2.6v3.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </a>
-      <a class="masthead__social masthead__social--x" href="https://x.com/golfsocialclub" target="_blank" rel="noopener" aria-label="X">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.66l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-        </svg>
-      </a>
+    <nav class="nav" aria-label="Menu">
+      <div class="nav__body" id="menu">
+        <div class="nav__group">
+          <button class="nav__link" type="button" aria-expanded="false" aria-controls="menu-app"><span data-da="Appen" data-en="The app">Appen</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5l7 7 7-7"/></svg></button>
+          <div class="nav__panel" id="menu-app"><ul class="nav__list">
+            <li><a class="nav__item" href="/golf-med-vennerne"><span class="nav__name" data-da="Med vennerne" data-en="With your friends">Med vennerne</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+            <li><a class="nav__item" href="/live-score-og-leaderboard"><span class="nav__name" data-da="Live score" data-en="Live score">Live score</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+            <li><a class="nav__item" href="/scan-dit-scorekort"><span class="nav__name" data-da="Scan dit scorekort" data-en="Scan your scorecard">Scan dit scorekort</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+            <li><a class="nav__item" href="/grupper"><span class="nav__name" data-da="Grupper" data-en="Groups">Grupper</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+            <li><a class="nav__item" href="/registrer-din-runde-til-dgu-handicappet"><span class="nav__name" data-da="Runder til DGU" data-en="Rounds to the DGU">Runder til DGU</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+            <li><a class="nav__item" href="/se-dine-runder-og-din-udvikling"><span class="nav__name" data-da="Din udvikling" data-en="Your development">Din udvikling</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+            <li><a class="nav__item" href="/log-dine-runder-fra-golfsimulatoren"><span class="nav__name" data-da="Indendørs golf" data-en="Indoor golf">Indendørs golf</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+            <li><a class="nav__item" href="/pay-and-play"><span class="nav__name" data-da="Pay &amp; Play" data-en="Pay &amp; Play">Pay &amp; Play</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+          </ul></div>
+        </div>
+        <a class="nav__link" href="/alle-artikler" aria-current="page" data-da="Fra banen" data-en="From the course">Fra banen</a>
+        <a class="nav__link" href="/om-os" data-da="Om os" data-en="About us">Om os</a>
+      </div>
+      <a class="nav__pill" href="/hent?c=web_menu" data-da="Hent appen" data-en="Get the app">Hent appen</a>
+      <button class="nav__burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 8.5h17"/><path d="M3.5 15.5h17"/></svg></button>
     </nav>
   </header>
 
-  <!-- ALL ARTICLES -->
-  <section class="blogs" id="all">
-    <div class="blogs__head">
-      <h1 class="blogs__title" data-da="Alle artikler" data-en="All articles">Alle artikler</h1>
-      <p class="blogs__intro" data-da="Alle guides, noter og historier ét sted, fra handicap og regler til stats, fitness og det sociale. Find rundt og læs mellem runderne." data-en="Every guide, note and story in one place, from handicap and rules to stats, fitness and the social side. Find your way in.">Alle guides, noter og historier ét sted, fra handicap og regler til stats, fitness og det sociale. Find rundt og læs mellem runderne.</p>
+  <!-- FROM THE COURSE : two featured, eight in the grid, the rest behind the button (built by build-frabanen.py) -->
+  <main class="fb" id="all">
+    <h1 class="fb-title" data-da="Fra banen" data-en="From the course">Fra banen</h1>
+    <div class="fb-grid">
+      <a class="fb-card fb-card--big fb-card--first" href="/pay-and-play"><span class="fb-img fb-img--left"><img fetchpriority="high" src="images/fb-payplay.webp" width="1800" height="1333" alt="Two friends walking up a fairway with their trolleys on an autumn day" /></span><span class="fb-text"><span class="fb-e" data-da="Pay &amp; Play" data-en="Pay &amp; Play">Pay &amp; Play</span><h2 class="fb-t" data-da="Pay and play med vennerne: givne slag og én vinder" data-en="Pay and play with friends: strokes given, one winner">Pay and play med vennerne: givne slag og én vinder</h2><span class="fb-m" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</span></span></a>
+      <a class="fb-card fb-card--big" href="/hvad-er-indendoers-handicap"><span class="fb-img fb-img--mid"><img fetchpriority="high" src="images/fb-simulator.webp" width="1620" height="1044" alt="A golfer mid-swing in an indoor simulator bay" /></span><span class="fb-text"><span class="fb-e" data-da="Indendørs" data-en="Indoor">Indendørs</span><h2 class="fb-t" data-da="Hvad er et indendørs handicap?" data-en="What is an indoor handicap?">Hvad er et indendørs handicap?</h2><span class="fb-m" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</span></span></a>
+      <a class="fb-card" href="/golf-uden-medlemskab"><span class="fb-img"><img loading="lazy" decoding="async" src="images/fb-social-walk.webp" width="1000" height="633" alt="Friends walking to the next tee with their golf bags" /></span><span class="fb-text"><span class="fb-e" data-da="Golf med vennerne" data-en="Golf with friends">Golf med vennerne</span><h2 class="fb-t" data-da="Golf uden medlemskab: sådan kommer du i gang" data-en="Golf without membership: how to start">Golf uden medlemskab: sådan kommer du i gang</h2><span class="fb-m" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</span></span></a>
+      <a class="fb-card" href="/find-en-golfmakker"><span class="fb-img"><img loading="lazy" decoding="async" src="images/fb-lp-venner-foto.webp" width="1000" height="1250" alt="Two friends walking towards the green with their trolleys" /></span><span class="fb-text"><span class="fb-e" data-da="Golf med vennerne" data-en="Golf with friends">Golf med vennerne</span><h2 class="fb-t" data-da="Sådan finder du en golfmakker" data-en="How to find a golf partner">Sådan finder du en golfmakker</h2><span class="fb-m" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</span></span></a>
+      <a class="fb-card" href="/golfregler-for-begyndere"><span class="fb-img"><img loading="lazy" decoding="async" src="images/fb-stableford-golfsocial-bold.webp" width="1000" height="633" alt="Two golf balls next to the flagstick at the hole" /></span><span class="fb-text"><span class="fb-e" data-da="For begyndere" data-en="For beginners">For begyndere</span><h2 class="fb-t" data-da="Golfregler for begyndere, forklaret enkelt" data-en="Golf rules for beginners, explained simply">Golfregler for begyndere, forklaret enkelt</h2><span class="fb-m" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</span></span></a>
+      <a class="fb-card" href="/golf-spil-og-vaeddemaal"><span class="fb-img fb-img--mid"><img loading="lazy" decoding="async" src="images/fb-social-jubel.webp" width="1000" height="633" alt="A golfer throwing his arms in the air on the green" /></span><span class="fb-text"><span class="fb-e" data-da="Golf med vennerne" data-en="Golf with friends">Golf med vennerne</span><h2 class="fb-t" data-da="Golfspil og væddemål: skins, nassau og wolf" data-en="Golf games and bets: skins, nassau and wolf">Golfspil og væddemål: skins, nassau og wolf</h2><span class="fb-m" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</span></span></a>
+      <a class="fb-card" href="/hvad-koster-det-at-spille-golf"><span class="fb-img"><img loading="lazy" decoding="async" src="images/fb-hvad-koster-golf-tee.webp" width="1000" height="633" alt="A golfer setting up to his tee shot on a sunny tee" /></span><span class="fb-text"><span class="fb-e" data-da="For begyndere" data-en="For beginners">For begyndere</span><h2 class="fb-t" data-da="Hvad koster det at spille golf?" data-en="What does it cost to play golf?">Hvad koster det at spille golf?</h2><span class="fb-m" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</span></span></a>
+      <a class="fb-card" href="/golfkoerekort"><span class="fb-img"><img loading="lazy" decoding="async" src="images/fb-golfkoerekort-range.webp" width="1000" height="633" alt="A row of mats and ball baskets on a driving range" /></span><span class="fb-text"><span class="fb-e" data-da="For begyndere" data-en="For beginners">For begyndere</span><h2 class="fb-t" data-da="Golfkørekort: sådan får du det, hvad det koster, og hvad det låser op" data-en="Golf license: how to get it, what it costs, and what it unlocks">Golfkørekort: sådan får du det, hvad det koster, og hvad det låser op</h2><span class="fb-m" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</span></span></a>
+      <a class="fb-card" href="/golf-spilleformer"><span class="fb-img fb-img--left"><img loading="lazy" decoding="async" src="images/fb-best-ball-green.webp" width="1000" height="633" alt="Two golfers walking up to a green" /></span><span class="fb-text"><span class="fb-e" data-da="Spilleformer" data-en="Formats">Spilleformer</span><h2 class="fb-t" data-da="Hvilke spilleformer findes der i golf?" data-en="Which formats are there in golf?">Hvilke spilleformer findes der i golf?</h2><span class="fb-m" data-da="~5 min læsning" data-en="~5 min read">~5 min læsning</span></span></a>
+      <a class="fb-card" href="/hvad-er-et-godt-golfhandicap"><span class="fb-img fb-img--left"><img loading="lazy" decoding="async" src="images/fb-godt-handicap-indspil.webp" width="1000" height="633" alt="A golfer hitting an approach shot over water in autumn" /></span><span class="fb-text"><span class="fb-e" data-da="Handicap" data-en="Handicap">Handicap</span><h2 class="fb-t" data-da="Hvad er et godt golfhandicap?" data-en="What is a good golf handicap?">Hvad er et godt golfhandicap?</h2><span class="fb-m" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</span></span></a>
     </div>
-    <hr class="blogs__rule" />
-
-    <div class="artcols">
-      <div class="bcol">
-        <a class="bcard" href="/hvad-er-indendoers-handicap">
-          <h3 class="bcard__title bcard__title--sm" data-da="Hvad er et indendørs handicap?" data-en="What is an indoor handicap?">Hvad er et indendørs handicap?</h3>
-          <p class="bcard__meta" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</p>
-        </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/pay-and-play">
-          <h3 class="bcard__title bcard__title--sm" data-da="Pay and play med vennerne: givne slag og én vinder" data-en="Pay and play with friends: strokes given, one winner">Pay and play med vennerne: givne slag og én vinder</h3>
-          <p class="bcard__meta" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</p>
-        </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/find-en-golfmakker">
-        <h3 class="bcard__title" data-da="Sådan finder du en golfmakker" data-en="How to find a golf partner">Sådan finder du en golfmakker</h3>
-        <p class="bcard__meta" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/hvad-er-medley-stableford">
-        <h3 class="bcard__title" data-da="Hvad er medley stableford i golf?" data-en="What is medley stableford in golf?">Hvad er medley stableford i golf?</h3>
-        <p class="bcard__meta" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/hvilket-handicap-starter-man-med">
-        <h3 class="bcard__title" data-da="Hvilket handicap starter man med i golf?" data-en="What handicap do you start with in golf?">Hvilket handicap starter man med i golf?</h3>
-        <p class="bcard__meta" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/hvad-koster-et-dgu-kort">
-        <h3 class="bcard__title" data-da="Hvad koster et DGU-kort, og hvad er fleksmedlemskab?" data-en="What does a DGU card cost, and what is a flex membership?">Hvad koster et DGU-kort, og hvad er fleksmedlemskab?</h3>
-        <p class="bcard__meta" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/hvad-er-texas-scramble">
-        <h3 class="bcard__title" data-da="Hvad er texas scramble i golf?" data-en="What is Texas scramble in golf?">Hvad er texas scramble i golf?</h3>
-        <p class="bcard__meta" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/hvad-er-greensome">
-        <h3 class="bcard__title" data-da="Hvad er greensome i golf?" data-en="What is greensomes in golf?">Hvad er greensome i golf?</h3>
-        <p class="bcard__meta" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/hvad-er-foursome">
-        <h3 class="bcard__title" data-da="Hvad er foursome i golf?" data-en="What is foursomes in golf?">Hvad er foursome i golf?</h3>
-        <p class="bcard__meta" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/hvad-er-best-ball-i-golf">
-        <h3 class="bcard__title" data-da="Hvad er best ball (fourball) i golf?" data-en="What is best ball (four-ball) in golf?">Hvad er best ball (fourball) i golf?</h3>
-        <p class="bcard__meta" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/hvad-er-hulspil">
-        <h3 class="bcard__title" data-da="Hvad er hulspil (matchplay) i golf?" data-en="What is match play in golf?">Hvad er hulspil (matchplay) i golf?</h3>
-        <p class="bcard__meta" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/hvad-er-et-dgu-nummer">
-        <h3 class="bcard__title" data-da="Hvad er et DGU-nummer, og hvor finder jeg mit?" data-en="What is a DGU number, and where do I find mine?">Hvad er et DGU-nummer, og hvor finder jeg mit?</h3>
-        <p class="bcard__meta" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/hvad-er-spillehandicap">
-        <h3 class="bcard__title" data-da="Hvad er spillehandicap i golf?" data-en="What is a playing handicap in golf?">Hvad er spillehandicap i golf?</h3>
-        <p class="bcard__meta" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/hvad-koster-det-at-spille-golf">
-        <h3 class="bcard__title" data-da="Hvad koster det at spille golf?" data-en="What does it cost to play golf?">Hvad koster det at spille golf?</h3>
-        <p class="bcard__meta" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/hvad-er-greenfee">
-        <h3 class="bcard__title" data-da="Hvad er greenfee?" data-en="What is a green fee?">Hvad er greenfee?</h3>
-        <p class="bcard__meta" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/golf-spilleformer">
-        <h3 class="bcard__title" data-da="Hvilke spilleformer findes der i golf?" data-en="Which formats are there in golf?">Hvilke spilleformer findes der i golf?</h3>
-        <p class="bcard__meta" data-da="~5 min læsning" data-en="~5 min read">~5 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/se-dine-runder-og-din-udvikling">
-        <h3 class="bcard__title" data-da="Kan jeg se mine runder og min udvikling samlet i en app?" data-en="Can I see my rounds and my development in one app?">Kan jeg se mine runder og min udvikling samlet i en app?</h3>
-        <p class="bcard__meta" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/scan-dit-scorekort">
-        <h3 class="bcard__title" data-da="Kan jeg scanne mit scorekort i stedet for at taste det?" data-en="Can I scan my scorecard instead of typing it in?">Kan jeg scanne mit scorekort i stedet for at taste det?</h3>
-        <p class="bcard__meta" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/log-dine-runder-fra-golfsimulatoren">
-        <h3 class="bcard__title" data-da="Kan jeg logge mine runder fra golfsimulatoren?" data-en="Can I log my rounds from the golf simulator?">Kan jeg logge mine runder fra golfsimulatoren?</h3>
-        <p class="bcard__meta" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/gratis-dansk-golf-app">
-        <h3 class="bcard__title" data-da="Findes der en gratis dansk golf-app til mig og mine venner?" data-en="Is there a free Danish golf app for me and my friends?">Findes der en gratis dansk golf-app til mig og mine venner?</h3>
-        <p class="bcard__meta" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/live-score-og-leaderboard">
-        <h3 class="bcard__title" data-da="Kan vi få live score og leaderboard, når vi spiller golf sammen?" data-en="Can we get live scoring and a leaderboard when we play golf together?">Kan vi få live score og leaderboard, når vi spiller golf sammen?</h3>
-        <p class="bcard__meta" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/registrer-din-runde-til-dgu-handicappet">
-        <h3 class="bcard__title" data-da="Kan jeg registrere min runde til DGU-handicappet i en app?" data-en="Can I register my round to my DGU handicap in an app?">Kan jeg registrere min runde til DGU-handicappet i en app?</h3>
-        <p class="bcard__meta" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/foelg-dine-venners-golfrunder">
-        <h3 class="bcard__title" data-da="Kan jeg følge mine venners golfrunder, gratis?" data-en="Can I follow my friends’ golf rounds, for free?">Kan jeg følge mine venners golfrunder, gratis?</h3>
-        <p class="bcard__meta" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/5-golf-courses-in-zealand-worth-every-krone">
-        <h3 class="bcard__title" data-da="5 golfbaner på Sjælland der er pengene værd" data-en="5 golf courses in Zealand that are worth every krone">5 golfbaner på Sjælland der er pengene værd</h3>
-        <p class="bcard__meta" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/golfkoerekort">
-        <h3 class="bcard__title" data-da="Golfkørekort: sådan får du det, hvad det koster, og hvad det låser op" data-en="Golf license: how to get it, what it costs, and what it unlocks">Golfkørekort: sådan får du det, hvad det koster, og hvad det låser op</h3>
-        <p class="bcard__meta" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/saadan-fungerer-whs-handicap">
-        <div class="bcard__img bcard__img--wide"><span class="bcard__img-bg" style="background-image:url('images/article-whs.webp')"></span></div>
-        <h3 class="bcard__title" data-da="Sådan fungerer WHS-handicap, forklaret enkelt" data-en="How the WHS handicap works, explained simply">Sådan fungerer WHS-handicap, forklaret enkelt</h3>
-        <p class="bcard__meta" data-da="~5 min læsning" data-en="~5 min read">~5 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/saadan-registrerer-du-en-taellende-runde">
-          <div class="bcard__img bcard__img--wide"><span class="bcard__img-bg" style="background-image:url('images/article-register-round.webp')"></span></div>
-          <h3 class="bcard__title" data-da="Sådan registrerer du en tællende runde" data-en="How to register a qualifying round">Sådan registrerer du en tællende runde</h3>
-          <p class="bcard__meta" data-da="~5 min læsning" data-en="~5 min read">~5 min læsning</p>
-        </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/dgu-collaboration">
-        <div class="bcard__img bcard__img--wide"><span class="bcard__img-bg" style="background-image:url('images/dgu-article.webp')"></span></div>
-        <h3 class="bcard__title" data-da="Hvordan hænger Golfsocial sammen med DGU?" data-en="How is Golfsocial connected to DGU?">Hvordan hænger Golfsocial sammen med DGU?</h3>
-        <p class="bcard__meta" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/golf-uden-medlemskab">
-          <h3 class="bcard__title bcard__title--sm" data-da="Golf uden medlemskab: sådan kommer du i gang" data-en="Golf without membership: how to start">Golf uden medlemskab: sådan kommer du i gang</h3>
-          <p class="bcard__meta" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</p>
-        </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/foerste-runde-med-vennerne">
-        <h3 class="bcard__title" data-da="Din første runde med vennerne uden at være flov" data-en="Your first round with mates without the cringe">Din første runde med vennerne uden at være flov</h3>
-        <p class="bcard__meta" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/putting-statistik">
-        <h3 class="bcard__title" data-da="Putting-statistik: hvad du skal måle, og hvad du kan droppe" data-en="Putting stats: what to measure and what to ignore">Putting-statistik: hvad du skal måle, og hvad du kan droppe</h3>
-        <p class="bcard__meta" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/kend-dine-golf-afstande">
-        <h3 class="bcard__title" data-da="Kend dine afstande: byg din egen distance-tabel" data-en="Know your distances: build your own distance chart">Kend dine afstande: byg din egen distance-tabel</h3>
-        <p class="bcard__meta" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/koellehoved-hastighed">
-        <h3 class="bcard__title" data-da="Jagten på køllehoved-hastighed" data-en="Chasing clubhead speed">Jagten på køllehoved-hastighed</h3>
-        <p class="bcard__meta" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/det-mentale-spil-i-golf">
-        <h3 class="bcard__title" data-da="Det mentale spil under pres" data-en="The mental game under pressure">Det mentale spil under pres</h3>
-        <p class="bcard__meta" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/stableford-forklaret">
-        <div class="bcard__img bcard__img--wide"><span class="bcard__img-bg" style="background-image:url('images/stableford-card.webp')"></span></div>
-        <h3 class="bcard__title" data-da="Stableford forklaret: sådan virker golfens pointsystem" data-en="Stableford explained: how golf’s points system works">Stableford forklaret: sådan virker golfens pointsystem</h3>
-        <p class="bcard__meta" data-da="~5 min læsning" data-en="~5 min read">~5 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/faa-dine-venner-med-til-golf">
-          <h3 class="bcard__title bcard__title--sm" data-da="Sådan får du vennerne med til golf" data-en="How to get your mates into golf">Sådan får du vennerne med til golf</h3>
-          <p class="bcard__meta" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</p>
-        </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/golf-er-blevet-ungt">
-        <h3 class="bcard__title" data-da="Golf er blevet ungt" data-en="Golf has gone young">Golf er blevet ungt</h3>
-        <p class="bcard__meta" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/dit-foerste-golfudstyr">
-        <div class="bcard__img bcard__img--wide"><span class="bcard__img-bg" style="background-image:url('images/article-gear.webp')"></span></div>
-        <h3 class="bcard__title" data-da="Sådan vælger du dit første golfudstyr" data-en="How to choose your first golf gear">Sådan vælger du dit første golfudstyr</h3>
-        <p class="bcard__meta" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/saadan-vaelger-du-golfsko">
-          <h3 class="bcard__title bcard__title--sm" data-da="Golfsko: sådan vælger du det rigtige par" data-en="Golf shoes: how to choose the right pair">Golfsko: sådan vælger du det rigtige par</h3>
-          <p class="bcard__meta" data-da="~5 min læsning" data-en="~5 min read">~5 min læsning</p>
-        </a>
-      </div>
-      <span class="blogs__div" aria-hidden="true"></span>
-      <div class="bcol">
-        <a class="bcard" href="/officielt-handicap-i-danmark">
-        <div class="bcard__img bcard__img--wide"><span class="bcard__img-bg" style="background-image:url('images/article-official-handicap.webp')"></span></div>
-        <h3 class="bcard__title" data-da="Sådan får du et officielt handicap i Danmark" data-en="How to get an official handicap in Denmark">Sådan får du et officielt handicap i Danmark</h3>
-        <p class="bcard__meta" data-da="~5 min læsning" data-en="~5 min read">~5 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/hvad-er-et-godt-golfhandicap">
-        <div class="bcard__img bcard__img--wide"><span class="bcard__img-bg" style="background-image:url('images/article-good-handicap.webp')"></span></div>
-        <h3 class="bcard__title" data-da="Hvad er et godt golfhandicap?" data-en="What is a good golf handicap?">Hvad er et godt golfhandicap?</h3>
-        <p class="bcard__meta" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/golf-for-begyndere">
-        <div class="bcard__img bcard__img--wide"><span class="bcard__img-bg" style="background-image:url('images/article-beginners.webp')"></span></div>
-        <h3 class="bcard__title" data-da="Golf for begyndere: sådan kommer du godt i gang" data-en="Golf for beginners: how to get started">Golf for begyndere: sådan kommer du godt i gang</h3>
-        <p class="bcard__meta" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/golfetikette-paa-banen">
-          <div class="bcard__img bcard__img--wide"><span class="bcard__img-bg" style="background-image:url('images/article-etiquette.webp')"></span></div>
-          <h3 class="bcard__title" data-da="Golfetikette: de uskrevne regler på banen" data-en="Golf etiquette: the unwritten rules on the course">Golfetikette: de uskrevne regler på banen</h3>
-          <p class="bcard__meta" data-da="~5 min læsning" data-en="~5 min read">~5 min læsning</p>
-        </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/de-tal-der-saenker-dit-handicap">
-        <h3 class="bcard__title" data-da="De tal der faktisk sænker dit handicap" data-en="The numbers that actually lower your handicap">De tal der faktisk sænker dit handicap</h3>
-        <p class="bcard__meta" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/strokes-gained-forklaret">
-        <h3 class="bcard__title" data-da="Strokes gained forklaret: sådan måler de bedste deres spil" data-en="Strokes gained explained: how the best measure their game">Strokes gained forklaret: sådan måler de bedste deres spil</h3>
-        <p class="bcard__meta" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/benchmark-dit-golfspil">
-        <h3 class="bcard__title" data-da="Hvad skiller et 15-handicap fra et 5-handicap?" data-en="What separates a 15 handicap from a 5 handicap?">Hvad skiller et 15-handicap fra et 5-handicap?</h3>
-        <p class="bcard__meta" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/golf-fitness">
-        <h3 class="bcard__title" data-da="Golf-fitness: træn som en atlet" data-en="Golf fitness: train like an athlete">Golf-fitness: træn som en atlet</h3>
-        <p class="bcard__meta" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/saadan-traener-de-bedste">
-        <h3 class="bcard__title" data-da="Sådan træner de bedste" data-en="How the best players practise">Sådan træner de bedste</h3>
-        <p class="bcard__meta" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/golf-spil-og-vaeddemaal">
-        <h3 class="bcard__title" data-da="Golfspil og væddemål: skins, nassau og wolf" data-en="Golf games and bets: skins, nassau and wolf">Golfspil og væddemål: skins, nassau og wolf</h3>
-        <p class="bcard__meta" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/gruppe-golf-tradition">
-          <h3 class="bcard__title bcard__title--sm" data-da="Gør gruppe-golf til en tradition" data-en="Make group golf a tradition">Gør gruppe-golf til en tradition</h3>
-          <p class="bcard__meta" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</p>
-        </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/we-made-threads-for-your-groups">
-        <h3 class="bcard__title" data-da="Vi har lavet Tråde til jeres grupper" data-en="We made Threads for your groups">Vi har lavet Tråde til jeres grupper</h3>
-        <p class="bcard__meta" data-da="~2 min læsning" data-en="~2 min read">~2 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/golftoej-til-unge">
-        <h3 class="bcard__title" data-da="Golftøj uden country club: de nye brands" data-en="Golf clothing without the country club: the new brands">Golftøj uden country club: de nye brands</h3>
-        <p class="bcard__meta" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</p>
-      </a>
-      </div>
-      <span class="blogs__div" aria-hidden="true"></span>
-      <div class="bcol">
-        <a class="bcard" href="/golfsocial-sync-dgu">
-          <h3 class="bcard__title bcard__title--sm" data-da="Din runde, synket fra DGU og klar til at dele." data-en="Your round, synced from DGU and ready to share.">Din runde, synket fra DGU og klar til at dele.</h3>
-          <p class="bcard__meta" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</p>
-        </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/saadan-saenker-du-dit-golfhandicap">
-        <div class="bcard__img bcard__img--wide"><span class="bcard__img-bg" style="background-image:url('images/article-lower-handicap.webp')"></span></div>
-        <h3 class="bcard__title" data-da="Sådan sænker du dit golfhandicap" data-en="How to lower your golf handicap">Sådan sænker du dit golfhandicap</h3>
-        <p class="bcard__meta" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/golfregler-for-begyndere">
-        <div class="bcard__img bcard__img--wide"><span class="bcard__img-bg" style="background-image:url('images/article-rules.webp')"></span></div>
-        <h3 class="bcard__title" data-da="Golfregler for begyndere, forklaret enkelt" data-en="Golf rules for beginners, explained simply">Golfregler for begyndere, forklaret enkelt</h3>
-        <p class="bcard__meta" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/golfordbog-for-begyndere">
-        <div class="bcard__img bcard__img--wide"><span class="bcard__img-bg" style="background-image:url('images/article-glossary.webp')"></span></div>
-        <h3 class="bcard__title" data-da="Golfordbog: de vigtigste golftermer for nye spillere" data-en="A golf glossary: the key terms for new players">Golfordbog: de vigtigste golftermer for nye spillere</h3>
-        <p class="bcard__meta" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/greens-in-regulation">
-        <h3 class="bcard__title" data-da="Greens in regulation: nøgletallet de fleste overser" data-en="Greens in regulation: the stat most players overlook">Greens in regulation: nøgletallet de fleste overser</h3>
-        <p class="bcard__meta" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/course-management-golf">
-        <h3 class="bcard__title" data-da="Course management: spil efter oddsene, ikke egoet" data-en="Course management: play the odds, not your ego">Course management: spil efter oddsene, ikke egoet</h3>
-        <p class="bcard__meta" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/kortspil-paa-tour-niveau">
-        <h3 class="bcard__title" data-da="Kortspil på tour-niveau" data-en="Short game at tour level">Kortspil på tour-niveau</h3>
-        <p class="bcard__meta" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/opvarmning-i-golf">
-        <h3 class="bcard__title" data-da="Opvarmning som proffer" data-en="Warm up like a pro">Opvarmning som proffer</h3>
-        <p class="bcard__meta" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/vejen-mod-elitegolf">
-        <h3 class="bcard__title" data-da="Vejen mod elite" data-en="The path to elite golf">Vejen mod elite</h3>
-        <p class="bcard__meta" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/5-surprising-social-benefits-of-playing-golf">
-        <div class="bcard__img bcard__img--wide"><span class="bcard__img-bg" style="background-image:url('images/social-group.webp')"></span></div>
-        <h3 class="bcard__title" data-da="5 overraskende sociale fordele ved at spille golf" data-en="5 Surprising Social Benefits of Playing Golf">5 overraskende sociale fordele ved at spille golf</h3>
-        <p class="bcard__meta" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/the-future-of-golf-how-tech-is-changing-the-game">
-        <div class="bcard__img bcard__img--wide"><span class="bcard__img-bg" style="background-image:url('images/blog-2.webp')"></span></div>
-        <h3 class="bcard__title" data-da="Golfens fremtid: Sådan ændrer teknologien spillet" data-en="The Future of Golf: How Tech Is Changing the Game">Golfens fremtid: Sådan ændrer teknologien spillet</h3>
-        <p class="bcard__meta" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</p>
-      </a>
-        <hr class="bcard__div" />
-        <a class="bcard" href="/youtube-golfere-du-skal-kende">
-        <h3 class="bcard__title" data-da="YouTube-golfere du skal kende" data-en="YouTube golfers you should know">YouTube-golfere du skal kende</h3>
-        <p class="bcard__meta" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</p>
-      </a>
-      </div>
-    </div>
-  </section>
+    <section class="fb-more">
+      <ul class="fb-list" id="fb-list">
+        <li><a class="fb-row" href="/hvad-er-medley-stableford"><span class="fb-e" data-da="Spilleformer" data-en="Formats">Spilleformer</span><h3 class="fb-t" data-da="Hvad er medley stableford i golf?" data-en="What is medley stableford in golf?">Hvad er medley stableford i golf?</h3><span class="fb-m" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</span></a></li>
+        <li><a class="fb-row" href="/hvilket-handicap-starter-man-med"><span class="fb-e" data-da="Handicap" data-en="Handicap">Handicap</span><h3 class="fb-t" data-da="Hvilket handicap starter man med i golf?" data-en="What handicap do you start with in golf?">Hvilket handicap starter man med i golf?</h3><span class="fb-m" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</span></a></li>
+        <li><a class="fb-row" href="/hvad-koster-et-dgu-kort"><span class="fb-e" data-da="Handicap" data-en="Handicap">Handicap</span><h3 class="fb-t" data-da="Hvad koster et DGU-kort, og hvad er fleksmedlemskab?" data-en="What does a DGU card cost, and what is a flex membership?">Hvad koster et DGU-kort, og hvad er fleksmedlemskab?</h3><span class="fb-m" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</span></a></li>
+        <li><a class="fb-row" href="/hvad-er-texas-scramble"><span class="fb-e" data-da="Spilleformer" data-en="Formats">Spilleformer</span><h3 class="fb-t" data-da="Hvad er texas scramble i golf?" data-en="What is Texas scramble in golf?">Hvad er texas scramble i golf?</h3><span class="fb-m" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</span></a></li>
+        <li><a class="fb-row" href="/hvad-er-greensome"><span class="fb-e" data-da="Spilleformer" data-en="Formats">Spilleformer</span><h3 class="fb-t" data-da="Hvad er greensome i golf?" data-en="What is greensomes in golf?">Hvad er greensome i golf?</h3><span class="fb-m" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</span></a></li>
+        <li><a class="fb-row" href="/hvad-er-foursome"><span class="fb-e" data-da="Spilleformer" data-en="Formats">Spilleformer</span><h3 class="fb-t" data-da="Hvad er foursome i golf?" data-en="What is foursomes in golf?">Hvad er foursome i golf?</h3><span class="fb-m" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</span></a></li>
+        <li><a class="fb-row" href="/hvad-er-best-ball-i-golf"><span class="fb-e" data-da="Spilleformer" data-en="Formats">Spilleformer</span><h3 class="fb-t" data-da="Hvad er best ball (fourball) i golf?" data-en="What is best ball (four-ball) in golf?">Hvad er best ball (fourball) i golf?</h3><span class="fb-m" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</span></a></li>
+        <li><a class="fb-row" href="/hvad-er-hulspil"><span class="fb-e" data-da="Spilleformer" data-en="Formats">Spilleformer</span><h3 class="fb-t" data-da="Hvad er hulspil (matchplay) i golf?" data-en="What is match play in golf?">Hvad er hulspil (matchplay) i golf?</h3><span class="fb-m" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</span></a></li>
+        <li><a class="fb-row" href="/hvad-er-et-dgu-nummer"><span class="fb-e" data-da="Handicap" data-en="Handicap">Handicap</span><h3 class="fb-t" data-da="Hvad er et DGU-nummer, og hvor finder jeg mit?" data-en="What is a DGU number, and where do I find mine?">Hvad er et DGU-nummer, og hvor finder jeg mit?</h3><span class="fb-m" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</span></a></li>
+        <li><a class="fb-row" href="/hvad-er-spillehandicap"><span class="fb-e" data-da="Handicap" data-en="Handicap">Handicap</span><h3 class="fb-t" data-da="Hvad er spillehandicap i golf?" data-en="What is a playing handicap in golf?">Hvad er spillehandicap i golf?</h3><span class="fb-m" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</span></a></li>
+        <li><a class="fb-row" href="/hvad-er-greenfee"><span class="fb-e" data-da="For begyndere" data-en="For beginners">For begyndere</span><h3 class="fb-t" data-da="Hvad er greenfee?" data-en="What is a green fee?">Hvad er greenfee?</h3><span class="fb-m" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</span></a></li>
+        <li><a class="fb-row" href="/5-golf-courses-in-zealand-worth-every-krone"><span class="fb-e" data-da="Golf med vennerne" data-en="Golf with friends">Golf med vennerne</span><h3 class="fb-t" data-da="5 golfbaner på Sjælland der er pengene værd" data-en="5 golf courses in Zealand that are worth every krone">5 golfbaner på Sjælland der er pengene værd</h3><span class="fb-m" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</span></a></li>
+        <li><a class="fb-row" href="/saadan-fungerer-whs-handicap"><span class="fb-e" data-da="Handicap" data-en="Handicap">Handicap</span><h3 class="fb-t" data-da="Sådan fungerer WHS-handicap, forklaret enkelt" data-en="How the WHS handicap works, explained simply">Sådan fungerer WHS-handicap, forklaret enkelt</h3><span class="fb-m" data-da="~5 min læsning" data-en="~5 min read">~5 min læsning</span></a></li>
+        <li><a class="fb-row" href="/saadan-registrerer-du-en-taellende-runde"><span class="fb-e" data-da="Handicap" data-en="Handicap">Handicap</span><h3 class="fb-t" data-da="Sådan registrerer du en tællende runde" data-en="How to register a qualifying round">Sådan registrerer du en tællende runde</h3><span class="fb-m" data-da="~5 min læsning" data-en="~5 min read">~5 min læsning</span></a></li>
+        <li><a class="fb-row" href="/foerste-runde-med-vennerne"><span class="fb-e" data-da="Golf med vennerne" data-en="Golf with friends">Golf med vennerne</span><h3 class="fb-t" data-da="Din første runde med vennerne uden at være flov" data-en="Your first round with mates without the cringe">Din første runde med vennerne uden at være flov</h3><span class="fb-m" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</span></a></li>
+        <li><a class="fb-row" href="/putting-statistik"><span class="fb-e" data-da="Bliv bedre" data-en="Get better">Bliv bedre</span><h3 class="fb-t" data-da="Putting-statistik: hvad du skal måle, og hvad du kan droppe" data-en="Putting stats: what to measure and what to ignore">Putting-statistik: hvad du skal måle, og hvad du kan droppe</h3><span class="fb-m" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</span></a></li>
+        <li><a class="fb-row" href="/kend-dine-golf-afstande"><span class="fb-e" data-da="Bliv bedre" data-en="Get better">Bliv bedre</span><h3 class="fb-t" data-da="Kend dine afstande: byg din egen distance-tabel" data-en="Know your distances: build your own distance chart">Kend dine afstande: byg din egen distance-tabel</h3><span class="fb-m" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</span></a></li>
+        <li><a class="fb-row" href="/koellehoved-hastighed"><span class="fb-e" data-da="Bliv bedre" data-en="Get better">Bliv bedre</span><h3 class="fb-t" data-da="Jagten på køllehoved-hastighed" data-en="Chasing clubhead speed">Jagten på køllehoved-hastighed</h3><span class="fb-m" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</span></a></li>
+        <li><a class="fb-row" href="/det-mentale-spil-i-golf"><span class="fb-e" data-da="Bliv bedre" data-en="Get better">Bliv bedre</span><h3 class="fb-t" data-da="Det mentale spil under pres" data-en="The mental game under pressure">Det mentale spil under pres</h3><span class="fb-m" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</span></a></li>
+        <li><a class="fb-row" href="/stableford-forklaret"><span class="fb-e" data-da="Spilleformer" data-en="Formats">Spilleformer</span><h3 class="fb-t" data-da="Stableford forklaret: sådan virker golfens pointsystem" data-en="Stableford explained: how golf’s points system works">Stableford forklaret: sådan virker golfens pointsystem</h3><span class="fb-m" data-da="~5 min læsning" data-en="~5 min read">~5 min læsning</span></a></li>
+        <li><a class="fb-row" href="/faa-dine-venner-med-til-golf"><span class="fb-e" data-da="Golf med vennerne" data-en="Golf with friends">Golf med vennerne</span><h3 class="fb-t" data-da="Sådan får du vennerne med til golf" data-en="How to get your mates into golf">Sådan får du vennerne med til golf</h3><span class="fb-m" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</span></a></li>
+        <li><a class="fb-row" href="/golf-er-blevet-ungt"><span class="fb-e" data-da="Golf med vennerne" data-en="Golf with friends">Golf med vennerne</span><h3 class="fb-t" data-da="Golf er blevet ungt" data-en="Golf has gone young">Golf er blevet ungt</h3><span class="fb-m" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</span></a></li>
+        <li><a class="fb-row" href="/dit-foerste-golfudstyr"><span class="fb-e" data-da="Udstyr" data-en="Gear">Udstyr</span><h3 class="fb-t" data-da="Sådan vælger du dit første golfudstyr" data-en="How to choose your first golf gear">Sådan vælger du dit første golfudstyr</h3><span class="fb-m" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</span></a></li>
+        <li><a class="fb-row" href="/saadan-vaelger-du-golfsko"><span class="fb-e" data-da="Udstyr" data-en="Gear">Udstyr</span><h3 class="fb-t" data-da="Golfsko: sådan vælger du det rigtige par" data-en="Golf shoes: how to choose the right pair">Golfsko: sådan vælger du det rigtige par</h3><span class="fb-m" data-da="~5 min læsning" data-en="~5 min read">~5 min læsning</span></a></li>
+        <li><a class="fb-row" href="/officielt-handicap-i-danmark"><span class="fb-e" data-da="Handicap" data-en="Handicap">Handicap</span><h3 class="fb-t" data-da="Sådan får du et officielt handicap i Danmark" data-en="How to get an official handicap in Denmark">Sådan får du et officielt handicap i Danmark</h3><span class="fb-m" data-da="~5 min læsning" data-en="~5 min read">~5 min læsning</span></a></li>
+        <li><a class="fb-row" href="/golf-for-begyndere"><span class="fb-e" data-da="For begyndere" data-en="For beginners">For begyndere</span><h3 class="fb-t" data-da="Golf for begyndere: sådan kommer du godt i gang" data-en="Golf for beginners: how to get started">Golf for begyndere: sådan kommer du godt i gang</h3><span class="fb-m" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</span></a></li>
+        <li><a class="fb-row" href="/golfetikette-paa-banen"><span class="fb-e" data-da="For begyndere" data-en="For beginners">For begyndere</span><h3 class="fb-t" data-da="Golfetikette: de uskrevne regler på banen" data-en="Golf etiquette: the unwritten rules on the course">Golfetikette: de uskrevne regler på banen</h3><span class="fb-m" data-da="~5 min læsning" data-en="~5 min read">~5 min læsning</span></a></li>
+        <li><a class="fb-row" href="/de-tal-der-saenker-dit-handicap"><span class="fb-e" data-da="Bliv bedre" data-en="Get better">Bliv bedre</span><h3 class="fb-t" data-da="De tal der faktisk sænker dit handicap" data-en="The numbers that actually lower your handicap">De tal der faktisk sænker dit handicap</h3><span class="fb-m" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</span></a></li>
+        <li><a class="fb-row" href="/strokes-gained-forklaret"><span class="fb-e" data-da="Bliv bedre" data-en="Get better">Bliv bedre</span><h3 class="fb-t" data-da="Strokes gained forklaret: sådan måler de bedste deres spil" data-en="Strokes gained explained: how the best measure their game">Strokes gained forklaret: sådan måler de bedste deres spil</h3><span class="fb-m" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</span></a></li>
+        <li><a class="fb-row" href="/benchmark-dit-golfspil"><span class="fb-e" data-da="Bliv bedre" data-en="Get better">Bliv bedre</span><h3 class="fb-t" data-da="Hvad skiller et 15-handicap fra et 5-handicap?" data-en="What separates a 15 handicap from a 5 handicap?">Hvad skiller et 15-handicap fra et 5-handicap?</h3><span class="fb-m" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</span></a></li>
+        <li><a class="fb-row" href="/golf-fitness"><span class="fb-e" data-da="Bliv bedre" data-en="Get better">Bliv bedre</span><h3 class="fb-t" data-da="Golf-fitness: træn som en atlet" data-en="Golf fitness: train like an athlete">Golf-fitness: træn som en atlet</h3><span class="fb-m" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</span></a></li>
+        <li><a class="fb-row" href="/saadan-traener-de-bedste"><span class="fb-e" data-da="Bliv bedre" data-en="Get better">Bliv bedre</span><h3 class="fb-t" data-da="Sådan træner de bedste" data-en="How the best players practise">Sådan træner de bedste</h3><span class="fb-m" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</span></a></li>
+        <li><a class="fb-row" href="/gruppe-golf-tradition"><span class="fb-e" data-da="Golf med vennerne" data-en="Golf with friends">Golf med vennerne</span><h3 class="fb-t" data-da="Gør gruppe-golf til en tradition" data-en="Make group golf a tradition">Gør gruppe-golf til en tradition</h3><span class="fb-m" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</span></a></li>
+        <li><a class="fb-row" href="/golftoej-til-unge"><span class="fb-e" data-da="Udstyr" data-en="Gear">Udstyr</span><h3 class="fb-t" data-da="Golftøj uden country club: de nye brands" data-en="Golf clothing without the country club: the new brands">Golftøj uden country club: de nye brands</h3><span class="fb-m" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</span></a></li>
+        <li><a class="fb-row" href="/saadan-saenker-du-dit-golfhandicap"><span class="fb-e" data-da="Bliv bedre" data-en="Get better">Bliv bedre</span><h3 class="fb-t" data-da="Sådan sænker du dit golfhandicap" data-en="How to lower your golf handicap">Sådan sænker du dit golfhandicap</h3><span class="fb-m" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</span></a></li>
+        <li><a class="fb-row" href="/golfordbog-for-begyndere"><span class="fb-e" data-da="For begyndere" data-en="For beginners">For begyndere</span><h3 class="fb-t" data-da="Golfordbog: de vigtigste golftermer for nye spillere" data-en="A golf glossary: the key terms for new players">Golfordbog: de vigtigste golftermer for nye spillere</h3><span class="fb-m" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</span></a></li>
+        <li><a class="fb-row" href="/greens-in-regulation"><span class="fb-e" data-da="Bliv bedre" data-en="Get better">Bliv bedre</span><h3 class="fb-t" data-da="Greens in regulation: nøgletallet de fleste overser" data-en="Greens in regulation: the stat most players overlook">Greens in regulation: nøgletallet de fleste overser</h3><span class="fb-m" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</span></a></li>
+        <li><a class="fb-row" href="/course-management-golf"><span class="fb-e" data-da="Bliv bedre" data-en="Get better">Bliv bedre</span><h3 class="fb-t" data-da="Course management: spil efter oddsene, ikke egoet" data-en="Course management: play the odds, not your ego">Course management: spil efter oddsene, ikke egoet</h3><span class="fb-m" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</span></a></li>
+        <li><a class="fb-row" href="/kortspil-paa-tour-niveau"><span class="fb-e" data-da="Bliv bedre" data-en="Get better">Bliv bedre</span><h3 class="fb-t" data-da="Kortspil på tour-niveau" data-en="Short game at tour level">Kortspil på tour-niveau</h3><span class="fb-m" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</span></a></li>
+        <li><a class="fb-row" href="/opvarmning-i-golf"><span class="fb-e" data-da="Bliv bedre" data-en="Get better">Bliv bedre</span><h3 class="fb-t" data-da="Opvarmning som proffer" data-en="Warm up like a pro">Opvarmning som proffer</h3><span class="fb-m" data-da="~6 min læsning" data-en="~6 min read">~6 min læsning</span></a></li>
+        <li><a class="fb-row" href="/vejen-mod-elitegolf"><span class="fb-e" data-da="Bliv bedre" data-en="Get better">Bliv bedre</span><h3 class="fb-t" data-da="Vejen mod elite" data-en="The path to elite golf">Vejen mod elite</h3><span class="fb-m" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</span></a></li>
+        <li><a class="fb-row" href="/5-surprising-social-benefits-of-playing-golf"><span class="fb-e" data-da="Golf med vennerne" data-en="Golf with friends">Golf med vennerne</span><h3 class="fb-t" data-da="5 overraskende sociale fordele ved at spille golf" data-en="5 Surprising Social Benefits of Playing Golf">5 overraskende sociale fordele ved at spille golf</h3><span class="fb-m" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</span></a></li>
+        <li><a class="fb-row" href="/the-future-of-golf-how-tech-is-changing-the-game"><span class="fb-e" data-da="Golf med vennerne" data-en="Golf with friends">Golf med vennerne</span><h3 class="fb-t" data-da="Golfens fremtid: Sådan ændrer teknologien spillet" data-en="The Future of Golf: How Tech Is Changing the Game">Golfens fremtid: Sådan ændrer teknologien spillet</h3><span class="fb-m" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</span></a></li>
+        <li><a class="fb-row" href="/youtube-golfere-du-skal-kende"><span class="fb-e" data-da="Golf med vennerne" data-en="Golf with friends">Golf med vennerne</span><h3 class="fb-t" data-da="YouTube-golfere du skal kende" data-en="YouTube golfers you should know">YouTube-golfere du skal kende</h3><span class="fb-m" data-da="~7 min læsning" data-en="~7 min read">~7 min læsning</span></a></li>
+        <li><a class="fb-row" href="/golf-med-vennerne"><span class="fb-e" data-da="Appen" data-en="The app">Appen</span><h3 class="fb-t" data-da="Alt det sociale ved golf, samlet i én app" data-en="Everything social about golf, in one app">Alt det sociale ved golf, samlet i én app</h3><span class="fb-m" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</span></a></li>
+        <li><a class="fb-row" href="/se-dine-runder-og-din-udvikling"><span class="fb-e" data-da="Appen" data-en="The app">Appen</span><h3 class="fb-t" data-da="Kan jeg se mine runder og min udvikling samlet i en app?" data-en="Can I see my rounds and my development in one app?">Kan jeg se mine runder og min udvikling samlet i en app?</h3><span class="fb-m" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</span></a></li>
+        <li><a class="fb-row" href="/scan-dit-scorekort"><span class="fb-e" data-da="Appen" data-en="The app">Appen</span><h3 class="fb-t" data-da="Kan jeg scanne mit scorekort i stedet for at taste det?" data-en="Can I scan my scorecard instead of typing it in?">Kan jeg scanne mit scorekort i stedet for at taste det?</h3><span class="fb-m" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</span></a></li>
+        <li><a class="fb-row" href="/log-dine-runder-fra-golfsimulatoren"><span class="fb-e" data-da="Appen" data-en="The app">Appen</span><h3 class="fb-t" data-da="Kan jeg logge mine runder fra golfsimulatoren?" data-en="Can I log my rounds from the golf simulator?">Kan jeg logge mine runder fra golfsimulatoren?</h3><span class="fb-m" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</span></a></li>
+        <li><a class="fb-row" href="/gratis-dansk-golf-app"><span class="fb-e" data-da="Appen" data-en="The app">Appen</span><h3 class="fb-t" data-da="Findes der en gratis dansk golf-app til mig og mine venner?" data-en="Is there a free Danish golf app for me and my friends?">Findes der en gratis dansk golf-app til mig og mine venner?</h3><span class="fb-m" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</span></a></li>
+        <li><a class="fb-row" href="/live-score-og-leaderboard"><span class="fb-e" data-da="Appen" data-en="The app">Appen</span><h3 class="fb-t" data-da="Kan vi få live score og leaderboard, når vi spiller golf sammen?" data-en="Can we get live scoring and a leaderboard when we play golf together?">Kan vi få live score og leaderboard, når vi spiller golf sammen?</h3><span class="fb-m" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</span></a></li>
+        <li><a class="fb-row" href="/registrer-din-runde-til-dgu-handicappet"><span class="fb-e" data-da="Appen" data-en="The app">Appen</span><h3 class="fb-t" data-da="Kan jeg registrere min runde til DGU-handicappet i en app?" data-en="Can I register my round to my DGU handicap in an app?">Kan jeg registrere min runde til DGU-handicappet i en app?</h3><span class="fb-m" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</span></a></li>
+        <li><a class="fb-row" href="/foelg-dine-venners-golfrunder"><span class="fb-e" data-da="Appen" data-en="The app">Appen</span><h3 class="fb-t" data-da="Kan jeg følge mine venners golfrunder, gratis?" data-en="Can I follow my friends’ golf rounds, for free?">Kan jeg følge mine venners golfrunder, gratis?</h3><span class="fb-m" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</span></a></li>
+        <li><a class="fb-row" href="/dgu-collaboration"><span class="fb-e" data-da="Appen" data-en="The app">Appen</span><h3 class="fb-t" data-da="Hvordan hænger Golfsocial sammen med DGU?" data-en="How is Golfsocial connected to DGU?">Hvordan hænger Golfsocial sammen med DGU?</h3><span class="fb-m" data-da="~3 min læsning" data-en="~3 min read">~3 min læsning</span></a></li>
+        <li><a class="fb-row" href="/we-made-threads-for-your-groups"><span class="fb-e" data-da="Appen" data-en="The app">Appen</span><h3 class="fb-t" data-da="Vi har lavet Tråde til jeres grupper" data-en="We made Threads for your groups">Vi har lavet Tråde til jeres grupper</h3><span class="fb-m" data-da="~2 min læsning" data-en="~2 min read">~2 min læsning</span></a></li>
+        <li><a class="fb-row" href="/golfsocial-sync-dgu"><span class="fb-e" data-da="Appen" data-en="The app">Appen</span><h3 class="fb-t" data-da="Din runde, synket fra DGU og klar til at dele." data-en="Your round, synced from DGU and ready to share.">Din runde, synket fra DGU og klar til at dele.</h3><span class="fb-m" data-da="~4 min læsning" data-en="~4 min read">~4 min læsning</span></a></li>
+      </ul>
+      <button class="fb-btn" type="button" aria-controls="fb-list" data-da="Vis flere artikler" data-en="Show more articles">Vis flere artikler</button>
+    </section>
+  </main>
 
   <section class="newsband">
     <div class="news">
@@ -485,5 +206,7 @@
   </footer>
 
   <script src="script.js?v=13"></script>
+  <script src="fra-banen.js?v=1"></script>
+  <script src="menu.js?v=10"></script>
 </body>
 </html>

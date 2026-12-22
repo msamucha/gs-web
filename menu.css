@@ -1,0 +1,122 @@
+/* ════════════════════ TOP MENU (22/12-2026) ════════════════════
+   Appen opens a panel with the parts of the app, Fra banen and Om os are plain links, Hent appen is the pill.
+   The HTML is written into every page by website-work/landing/menu.py. The social links live in the footer. */
+.masthead { position: relative; z-index: 30; }
+.nav { position: relative; display: flex; align-items: center; gap: 3.6rem; }
+.nav__body { display: flex; align-items: center; gap: 3.6rem; }
+.nav__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 1rem 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-weight: 500;
+  font-size: 1.8rem;
+  letter-spacing: -0.03rem;
+  color: var(--black);
+  cursor: pointer;
+  transition: color 0.18s var(--ease);
+}
+.nav__link:hover { color: var(--accent); }
+.nav__link[aria-current] { text-decoration: underline; text-underline-offset: 0.6rem; text-decoration-thickness: 0.1rem; }
+.nav__link svg { width: 1.3rem; height: 1.3rem; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.25s var(--ease-out); }
+.nav__link[aria-expanded="true"] svg { transform: rotate(180deg); }
+.nav__pill {
+  display: inline-flex;
+  align-items: center;
+  height: 4.6rem;
+  padding: 0 2.3rem;
+  border-radius: 99rem;
+  background: #10241f;
+  color: #fcfbf8;
+  font-weight: 500;
+  font-size: 1.7rem;
+  letter-spacing: -0.02rem;
+  white-space: nowrap;
+  transition: background-color 0.25s var(--ease);
+}
+.nav__pill:hover { background: var(--accent); }
+.nav__burger { display: none; }
+.nav :focus-visible { outline: 0.2rem solid var(--accent); outline-offset: 0.4rem; border-radius: 0.6rem; }
+.nav__pill:focus-visible { border-radius: 99rem; }
+
+.nav__panel {
+  position: absolute;
+  top: calc(100% + 1.2rem);
+  right: 0;
+  width: 60rem;
+  padding: 1.6rem;
+  border-radius: 2.6rem;
+  background: var(--white);
+  box-shadow: 0 3rem 7rem rgba(16, 36, 31, 0.16), 0 0.4rem 1.4rem rgba(16, 36, 31, 0.07);
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(-0.6rem);
+  transition: opacity 0.18s var(--ease), transform 0.25s var(--ease-out), visibility 0s linear 0.18s;
+}
+/* keeps the panel open while the pointer crosses the gap */
+.nav__panel::before { content: ""; position: absolute; left: 0; right: 0; top: -1.4rem; height: 1.4rem; }
+.nav__group.is-open .nav__panel { visibility: visible; opacity: 1; transform: none; transition-delay: 0s; }
+/* text only; an arrow slides in on the one you point at */
+.nav__list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; }
+.nav__item { display: flex; align-items: center; justify-content: space-between; gap: 1.6rem; padding: 1.4rem 1.6rem; border-radius: 1.4rem; white-space: nowrap; transition: background-color 0.18s var(--ease); }
+.nav__name { font-weight: 500; font-size: 2.1rem; line-height: 2.8rem; letter-spacing: -0.05rem; color: var(--black); }
+.nav__item svg { flex: none; width: 1.9rem; height: 1.9rem; fill: none; stroke: var(--accent); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; opacity: 0; transform: translateX(-0.8rem); transition: opacity 0.18s var(--ease), transform 0.28s var(--ease-out); }
+.nav__item:hover, .nav__item:focus-visible, .nav__item[aria-current] { background: #f0f4f1; }
+.nav__item:hover svg, .nav__item:focus-visible svg { opacity: 1; transform: none; }
+
+@media (max-width: 1024px) {
+  .nav, .nav__body { gap: 1.4rem; }
+  .nav__pill { height: 4rem; padding: 0 1.8rem; font-size: 1.6rem; }
+  .js .nav__burger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 4.4rem;
+    height: 4.4rem;
+    margin-right: -1rem;
+    border: 0;
+    background: none;
+    color: var(--black);
+    cursor: pointer;
+  }
+  .nav__burger svg { width: 2.6rem; height: 2.6rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }
+  .nav__burger path { transition: transform 0.25s var(--ease-out); transform-origin: 12px 12px; }
+  .nav__burger[aria-expanded="true"] path:first-child { transform: rotate(45deg) translateY(3.5px); }
+  .nav__burger[aria-expanded="true"] path:last-child { transform: rotate(-45deg) translateY(-3.5px); }
+  .nav__body {
+    position: absolute;
+    top: calc(100% + 1rem);
+    left: 1.2rem;
+    right: 1.2rem;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 1.4rem 1rem 1.2rem;
+    border-radius: 2.4rem;
+    background: var(--white);
+    box-shadow: 0 3rem 7rem rgba(16, 36, 31, 0.22), 0 0.4rem 1.4rem rgba(16, 36, 31, 0.08);
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-0.6rem);
+    transition: opacity 0.18s var(--ease), transform 0.25s var(--ease-out), visibility 0s linear 0.18s;
+  }
+  .nav.is-open .nav__body { visibility: visible; opacity: 1; transform: none; transition-delay: 0s; }
+  .nav__link { padding: 1.3rem 1.4rem; font-size: 2rem; }
+  .nav__body > .nav__link { border-top: 0.1rem solid rgba(0, 0, 0, 0.09); }
+  /* on a phone: the names under each other */
+  .nav { position: static; }
+  .nav__group > .nav__link { display: none; }
+  .nav__panel { position: static; width: auto; padding: 0 0 1rem; border-radius: 0; box-shadow: none; visibility: inherit; opacity: 1; transform: none; transition: none; }
+  .nav__list { grid-template-columns: 1fr; gap: 0; }
+  .nav__item { padding: 0.8rem 1.4rem; }
+  .nav__name { font-size: 2rem; line-height: 2.6rem; }
+}
+/* a tablet: same menu, but a card under the button instead of the full width */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .masthead { padding-left: var(--gut-wide); padding-right: var(--gut-wide); }
+  .nav__body { left: auto; right: var(--gut-wide); width: 40rem; }
+}
+@media (prefers-reduced-motion: reduce) { .nav *, .nav { transition: none; } }

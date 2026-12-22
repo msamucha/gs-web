@@ -94,6 +94,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" />
   <link rel="stylesheet" href="styles.css?v=27-11d" />
+  <link rel="stylesheet" href="menu.css?v=10" />
   <link rel="stylesheet" href="landing.css?v=12" />
 </head>
 <body>
@@ -103,33 +104,26 @@
     <a class="masthead__brand" href="/" aria-label="Golfsocial">
       <img class="masthead__logo" src="images/logo.svg" alt="Golfsocial" />
     </a>
-    <nav class="masthead__nav" aria-label="Top">
-      <a class="masthead__social" href="https://instagram.com/golfsocial_club" target="_blank" rel="noopener" aria-label="Instagram">
-        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.7"/>
-          <circle cx="12" cy="12" r="3.8" stroke="currentColor" stroke-width="1.7"/>
-          <circle cx="17" cy="7" r="1.05" fill="currentColor"/>
-        </svg>
-      </a>
-      <a class="masthead__social" href="https://www.facebook.com/1107518079119264" target="_blank" rel="noopener" aria-label="Facebook">
-        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.7"/>
-          <path d="M12.3 16.6V10.2c0-1.3.8-2.1 2.1-2.1h.5M10.1 11.8h4.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </a>
-      <a class="masthead__social" href="https://www.linkedin.com/company/golfsocial" target="_blank" rel="noopener" aria-label="LinkedIn">
-        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <rect x="3.5" y="3.5" width="17" height="17" rx="4" stroke="currentColor" stroke-width="1.7"/>
-          <path d="M7.4 10.6v6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
-          <circle cx="7.4" cy="7.9" r="0.6" fill="currentColor"/>
-          <path d="M11.1 16.6v-6m0 2.5c0-1.6 1-2.5 2.3-2.5 1.2 0 2.1.9 2.1 2.6v3.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </a>
-      <a class="masthead__social masthead__social--x" href="https://x.com/golfsocialclub" target="_blank" rel="noopener" aria-label="X">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.66l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-        </svg>
-      </a>
+    <nav class="nav" aria-label="Menu">
+      <div class="nav__body" id="menu">
+        <div class="nav__group">
+          <button class="nav__link" type="button" aria-expanded="false" aria-controls="menu-app" aria-current="true"><span data-da="Appen" data-en="The app">Appen</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5l7 7 7-7"/></svg></button>
+          <div class="nav__panel" id="menu-app"><ul class="nav__list">
+            <li><a class="nav__item" href="/golf-med-vennerne"><span class="nav__name" data-da="Med vennerne" data-en="With your friends">Med vennerne</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+            <li><a class="nav__item" href="/live-score-og-leaderboard"><span class="nav__name" data-da="Live score" data-en="Live score">Live score</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+            <li><a class="nav__item" href="/scan-dit-scorekort"><span class="nav__name" data-da="Scan dit scorekort" data-en="Scan your scorecard">Scan dit scorekort</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+            <li><a class="nav__item" href="/grupper"><span class="nav__name" data-da="Grupper" data-en="Groups">Grupper</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+            <li><a class="nav__item" href="/registrer-din-runde-til-dgu-handicappet"><span class="nav__name" data-da="Runder til DGU" data-en="Rounds to the DGU">Runder til DGU</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+            <li><a class="nav__item" href="/se-dine-runder-og-din-udvikling"><span class="nav__name" data-da="Din udvikling" data-en="Your development">Din udvikling</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+            <li><a class="nav__item" href="/log-dine-runder-fra-golfsimulatoren" aria-current="page"><span class="nav__name" data-da="Indendørs golf" data-en="Indoor golf">Indendørs golf</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+            <li><a class="nav__item" href="/pay-and-play"><span class="nav__name" data-da="Pay &amp; Play" data-en="Pay &amp; Play">Pay &amp; Play</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+          </ul></div>
+        </div>
+        <a class="nav__link" href="/alle-artikler" data-da="Fra banen" data-en="From the course">Fra banen</a>
+        <a class="nav__link" href="/om-os" data-da="Om os" data-en="About us">Om os</a>
+      </div>
+      <a class="nav__pill" href="/hent?c=web_menu" data-da="Hent appen" data-en="Get the app">Hent appen</a>
+      <button class="nav__burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 8.5h17"/><path d="M3.5 15.5h17"/></svg></button>
     </nav>
   </header>
 
@@ -418,5 +412,6 @@
   </footer>
 
   <script src="article.js?v=5"></script>
+  <script src="menu.js?v=10"></script>
 </body>
 </html>
