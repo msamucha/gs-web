@@ -34,6 +34,7 @@ Golfsocial er gratis at spille med vennerne: live score, spilleformerne, grupper
 - [Golfkørekort: vejen ind og hvad det koster](https://golfsocial.club/golfkoerekort)
 - [Hvad er greenfee?](https://golfsocial.club/hvad-er-greenfee)
 - [Hvad koster det at spille golf?](https://golfsocial.club/hvad-koster-det-at-spille-golf): cirkapriser på golfkørekort, medlemskab, greenfee og udstyr.
+- [Pay and play med vennerne: givne slag og én vinder](https://golfsocial.club/pay-and-play)
 - [Golf uden medlemskab](https://golfsocial.club/golf-uden-medlemskab)
 - [Golfregler for begyndere](https://golfsocial.club/golfregler-for-begyndere)
 - [Greens in regulation](https://golfsocial.club/greens-in-regulation)

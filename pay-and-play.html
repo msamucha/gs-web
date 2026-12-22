@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<!--
+  GOLFSOCIAL — LANDING PAGE  (landing.css)
+  A question as the headline, the app answering it beside it, then one point per plane.
+-->
+<html lang="da" data-lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png?v=2" />
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png?v=2" />
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png?v=2" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta name="theme-color" content="#123f36" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <script>document.documentElement.classList.add('js');</script>
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XEBPZS1TT2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XEBPZS1TT2');
+  </script>
+
+  <!-- page title + description for search engines / social -->
+  <title>Pay and play med vennerne: givne slag og live score · Golfsocial</title>
+  <meta name="description" content="9 huller pay and play med vennerne. Giv hinanden slag, før scoren live, og se hele vejen, hvem der fører. Uden handicap og gratis i Golfsocial." />
+
+  <link rel="canonical" href="https://golfsocial.club/pay-and-play" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Golfsocial" />
+  <meta property="og:locale" content="da_DK" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:title" content="Pay and play med vennerne: givne slag og live score · Golfsocial" />
+  <meta property="og:description" content="9 huller pay and play med vennerne. Giv hinanden slag, før scoren live, og se hele vejen, hvem der fører. Uden handicap og gratis i Golfsocial." />
+  <meta property="og:url" content="https://golfsocial.club/pay-and-play" />
+  <meta property="og:image" content="https://golfsocial.club/images/og-pay-and-play.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pay and play med vennerne: givne slag og live score · Golfsocial" />
+  <meta name="twitter:description" content="9 huller pay and play med vennerne. Giv hinanden slag, før scoren live, og se hele vejen, hvem der fører. Uden handicap og gratis i Golfsocial." />
+  <meta name="twitter:image" content="https://golfsocial.club/images/og-pay-and-play.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "mainEntityOfPage": "https://golfsocial.club/pay-and-play",
+    "headline": "Pay and play med vennerne: givne slag og én vinder",
+    "description": "9 huller pay and play med vennerne. Giv hinanden slag, før scoren live, og se hele vejen, hvem der fører. Uden handicap og gratis i Golfsocial.",
+    "image": "https://golfsocial.club/images/og-pay-and-play.png",
+    "inLanguage": "da-DK",
+    "datePublished": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "author": { "@type": "Organization", "name": "Golfsocial" },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Golfsocial",
+      "logo": { "@type": "ImageObject", "url": "https://golfsocial.club/images/logo.svg" }
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://golfsocial.club/" },
+      { "@type": "ListItem", "position": 2, "name": "Pay and play med vennerne: givne slag og én vinder", "item": "https://golfsocial.club/pay-and-play" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type": "Question", "name": "Hvad er pay and play i golf?", "acceptedAnswer": {"@type": "Answer", "text": "Du betaler for runden og spiller uden at være medlem af en klub. Mange pay and play-baner har 9 huller eller er par 3-baner. Kravene er forskellige, så tjek banens side, før I tager afsted."}},
+      {"@type": "Question", "name": "Skal man have handicap for at bruge Golfsocial?", "acceptedAnswer": {"@type": "Answer", "text": "Nej. Vælg Pay & Play, når du opretter dig, så spiller du uden handicap og uden at forbinde til DGU."}},
+      {"@type": "Question", "name": "Hvad er givne slag i golf?", "acceptedAnswer": {"@type": "Answer", "text": "Slag, som en spiller får trukket fra sin score, så spillere på forskelligt niveau kan spille lige op. Får du 6 slag og går rundt i 36, er dit resultat 30. I appen hedder det Slag ift. par."}},
+      {"@type": "Question", "name": "Hvor mange slag skal vi give hinanden på 9 huller?", "acceptedAnswer": {"@type": "Answer", "text": "Se på jeres seneste runder på samme bane. Går den ene normalt rundt i 32 og den anden i 38, er 6 slag et godt sted at starte. Ret tallet næste gang, hvis den samme vinder hver lørdag."}},
+      {"@type": "Question", "name": "Skal alle have appen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, dem du tilføjer til runden, skal have en profil og være venner med dig i appen. Det er nok, at én taster scoren for alle fire."}},
+      {"@type": "Question", "name": "Hvad hvis vi har et DGU-handicap?", "acceptedAnswer": {"@type": "Answer", "text": "Er du forbundet til DGU, regner Score Live med jeres handicap i stedet for givne slag, og I kan spille stableford eller slagspil."}},
+      {"@type": "Question", "name": "Hvad koster det?", "acceptedAnswer": {"@type": "Answer", "text": "Golfsocial er gratis. I betaler kun banen for runden."}}
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="styles.css?v=27-11d" />
+  <link rel="stylesheet" href="landing.css?v=13" />
+</head>
+<body>
+
+  <!-- ════════════════════ HEADER (do not edit) ════════════════════ -->
+  <header class="masthead">
+    <a class="masthead__brand" href="/" aria-label="Golfsocial">
+      <img class="masthead__logo" src="images/logo.svg" alt="Golfsocial" />
+    </a>
+    <nav class="masthead__nav" aria-label="Top">
+      <a class="masthead__social" href="https://instagram.com/golfsocial_club" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.7"/>
+          <circle cx="12" cy="12" r="3.8" stroke="currentColor" stroke-width="1.7"/>
+          <circle cx="17" cy="7" r="1.05" fill="currentColor"/>
+        </svg>
+      </a>
+      <a class="masthead__social" href="https://www.facebook.com/1107518079119264" target="_blank" rel="noopener" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.7"/>
+          <path d="M12.3 16.6V10.2c0-1.3.8-2.1 2.1-2.1h.5M10.1 11.8h4.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+      <a class="masthead__social" href="https://www.linkedin.com/company/golfsocial" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="3.5" y="3.5" width="17" height="17" rx="4" stroke="currentColor" stroke-width="1.7"/>
+          <path d="M7.4 10.6v6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          <circle cx="7.4" cy="7.9" r="0.6" fill="currentColor"/>
+          <path d="M11.1 16.6v-6m0 2.5c0-1.6 1-2.5 2.3-2.5 1.2 0 2.1.9 2.1 2.6v3.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+      <a class="masthead__social masthead__social--x" href="https://x.com/golfsocialclub" target="_blank" rel="noopener" aria-label="X">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.66l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+        </svg>
+      </a>
+    </nav>
+  </header>
+
+  <main class="lp">
+  <!-- ════════════════════ 1 · HERO : the Saturday round, strokes given and who is leading ════════════════════ -->
+  <section class="lp-hero">
+    <div class="lp-hero__text">
+      <p class="lp-eyebrow" data-da="Pay &amp; Play" data-en="Pay &amp; Play">Pay &amp; Play</p>
+      <h1 class="lp-hero__title" data-da="Pay and play med vennerne: givne slag og én vinder" data-en="Pay and play with friends: strokes given, one winner">Pay and play med vennerne: givne slag og én vinder</h1>
+      <p class="lp-hero__lead" data-da="Lørdag formiddag, 9 huller og de faste venner. Giv hinanden slag før start, tast scoren hul for hul, og se hele vejen, hvem der fører. Ingen af jer behøver et handicap." data-en="Saturday morning, 9 holes and the usual friends. Give each other strokes before you start, enter the score hole by hole, and see who is leading all the way round. None of you need a handicap.">Lørdag formiddag, 9 huller og de faste venner. Giv hinanden slag før start, tast scoren hul for hul, og se hele vejen, hvem der fører. Ingen af jer behøver et handicap.</p>
+      <div class="lp-hero__cta">
+        <a class="lp-pill" href="/hent?c=web_pay_and_play"><span data-da="Hent Golfsocial" data-en="Get Golfsocial">Hent Golfsocial</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="lp-link" href="#saadan" data-da="Se, hvordan det virker" data-en="See how it works">Se, hvordan det virker</a>
+      </div>
+    </div>
+    <div class="lp-stage lp-stage--live lp-stage--pp">
+      <figure class="lp-float lp-float--fade lp-lv__hole">
+          <span class="lp-float__in"><img fetchpriority="high" src="images/lp-pp-hul.webp" width="1290" height="1990" alt="Score Live in Golfsocial on hole 7 of 9, a par 3: the strokes for four friends, with buttons to add or remove a stroke" /></span>
+        </figure>
+      <figure class="lp-float lp-float--near lp-lv__format">
+          <span class="lp-float__in"><img loading="lazy" decoding="async" src="images/lp-pp-givne.webp" width="1290" height="860" alt="Slag ift. par in Golfsocial: Michel starts on 0, Nicolai on minus 2, Mikkel on minus 6 and Rasmus on minus 8" /></span>
+        </figure>
+      <figure class="lp-float lp-float--near lp-lv__board">
+          <span class="lp-float__in"><img loading="lazy" decoding="async" src="images/lp-pp-stilling.webp" width="1290" height="1166" alt="The standings after 9 holes in Golfsocial: Mikkel Andersen first with 36 strokes and a result of 30, ahead of Nicolai Brandt on 31, Michel Samucha on 32 and Rasmus Jensen on 33" /></span>
+        </figure>
+    </div>
+  </section>
+
+  <!-- ════════════════════ 2 · STEPS : the deep green plane ════════════════════ -->
+  <section class="lp-steps" id="saadan">
+    <div class="lp-steps__head">
+      <h2 class="lp-steps__title" data-da="Sådan starter I lørdagens runde" data-en="How to start Saturday’s round">Sådan starter I lørdagens runde</h2>
+      <p class="lp-steps__lead" data-da="Gør det, mens I venter på første tee." data-en="Do it while you wait on the first tee.">Gør det, mens I venter på første tee.</p>
+    </div>
+    <ol class="lp-steps__list">
+      <li data-da="Hent Golfsocial, og vælg Pay &amp; Play, når du opretter dig. Så spiller du uden handicap." data-en="Get Golfsocial and choose Pay &amp; Play when you sign up. Then you play without a handicap.">Hent Golfsocial, og vælg Pay &amp; Play, når du opretter dig. Så spiller du uden handicap.</li>
+      <li data-da="Bliv venner med dem, du spiller med, i appen." data-en="Become friends in the app with the people you play with.">Bliv venner med dem, du spiller med, i appen.</li>
+      <li data-da="Tryk på Score Live, og find banen." data-en="Tap Score Live and find the course.">Tryk på Score Live, og find banen.</li>
+      <li data-da="Tilføj vennerne. I kan være op til fire." data-en="Add your friends. You can be up to four.">Tilføj vennerne. I kan være op til fire.</li>
+      <li data-da="Giv slag til dem, der skal have dem, og tryk Start runde." data-en="Give strokes to those who need them, and tap Start runde.">Giv slag til dem, der skal have dem, og tryk Start runde.</li>
+      <li data-da="Tast slagene ind for alle, hul for hul. Tryk på pokalen for at se stillingen." data-en="Enter the strokes for everyone, hole by hole. Tap the trophy to see the standings.">Tast slagene ind for alle, hul for hul. Tryk på pokalen for at se stillingen.</li>
+    </ol>
+  </section>
+
+  <!-- ════════════════════ 3 · STROKES GIVEN : a photo and the sum ════════════════════ -->
+  <section class="lp-moment">
+    <div class="lp-moment__text">
+      <h2 class="lp-moment__title" data-da="Givne slag gør det lige" data-en="Strokes given make it even">Givne slag gør det lige</h2>
+      <p class="lp-moment__p" data-da="Den ene spiller hver uge, den anden har været afsted to gange i år. Giv den nyeste 6 slag på 9 huller, så er der noget at spille om. I bestemmer selv tallet for hver spiller, og appen trækker det fra scoren, så stillingen altid passer." data-en="One of you plays every week, another has been out twice this year. Give the newest player 6 strokes over 9 holes, and there is something to play for. You decide the number for each player, and the app takes it off the score, so the standings are always right.">Den ene spiller hver uge, den anden har været afsted to gange i år. Giv den nyeste 6 slag på 9 huller, så er der noget at spille om. I bestemmer selv tallet for hver spiller, og appen trækker det fra scoren, så stillingen altid passer.</p>
+    </div>
+    <div class="lp-moment__visual lp-stage lp-stage--cost lp-stage--sum">
+      <figure class="lp-photo lp-photo--cost">
+        <img loading="lazy" decoding="async" src="images/lp-pp-foto.webp" width="1400" height="1750" alt="Two friends walking up a fairway with their trolleys on an autumn morning" />
+      </figure>
+      <div class="lp-bill">
+        <p class="lp-bill__label" data-da="Mikkel, 9 huller" data-en="Mikkel, 9 holes">Mikkel, 9 huller</p>
+        <dl>
+          <div><dt data-da="Slag" data-en="Strokes">Slag</dt><dd>36</dd></div>
+          <div><dt data-da="Givne slag" data-en="Strokes given">Givne slag</dt><dd>−6</dd></div>
+          <div class="lp-bill__sum"><dt data-da="Resultat" data-en="Result">Resultat</dt><dd>30</dd></div>
+        </dl>
+        <p class="lp-bill__note" data-da="Michel gik rundt i 32 uden givne slag. Mikkel vinder." data-en="Michel went round in 32 with no strokes given. Mikkel wins.">Michel gik rundt i 32 uden givne slag. Mikkel vinder.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════ 4 · WHAT TO PLAY FOR : one per line ════════════════════ -->
+  <section class="lp-facts">
+    <div class="lp-facts__head">
+      <h2 class="lp-facts__title" data-da="Hvad spiller I om?" data-en="What are you playing for?">Hvad spiller I om?</h2>
+      <p class="lp-moment__p" data-da="Taberen giver kaffen bagefter." data-en="The loser buys the coffee afterwards.">Taberen giver kaffen bagefter.</p>
+    </div>
+    <dl class="lp-facts__list">
+      <div class="lp-facts__row"><dt data-da="Færrest slag" data-en="Fewest strokes">Færrest slag</dt><dd data-da="Laveste score efter givne slag vinder. Den holder appen styr på for jer." data-en="The lowest score after strokes given wins. The app keeps track of this one for you.">Laveste score efter givne slag vinder. Den holder appen styr på for jer.</dd></div>
+      <div class="lp-facts__row"><dt data-da="Tættest på" data-en="Closest to the pin">Tættest på</dt><dd data-da="Vælg et par 3-hul. Den, der ligger tættest på flaget efter ét slag, vinder hullet." data-en="Pick a par 3. Whoever is closest to the flag after one shot wins the hole.">Vælg et par 3-hul. Den, der ligger tættest på flaget efter ét slag, vinder hullet.</dd></div>
+      <div class="lp-facts__row"><dt data-da="Hulspil" data-en="Match play">Hulspil</dt><dd data-da="To mod to eller én mod én. Færrest slag vinder hullet, flest vundne huller vinder." data-en="Two against two or one against one. Fewest strokes wins the hole, most holes won wins the match.">To mod to eller én mod én. Færrest slag vinder hullet, flest vundne huller vinder.</dd></div>
+      <div class="lp-facts__row"><dt data-da="Skins" data-en="Skins">Skins</dt><dd data-da="Hvert hul er en præmie værd. Deler I hullet, går præmien videre til det næste." data-en="Each hole is worth a prize. If you tie the hole, the prize carries over to the next.">Hvert hul er en præmie værd. Deler I hullet, går præmien videre til det næste.</dd></div>
+    </dl>
+  </section>
+
+  <!-- ════════════════════ 5 · LIVE OR SCAN ════════════════════ -->
+  <section class="lp-moment lp-moment--flip">
+    <div class="lp-moment__text">
+      <h2 class="lp-moment__title" data-da="Tast undervejs, eller scan kortet bagefter" data-en="Enter it as you play, or scan the card afterwards">Tast undervejs, eller scan kortet bagefter</h2>
+      <p class="lp-moment__p" data-da="Med Score Live kan I se stillingen fra hul til hul. Vil I hellere skrive på papir, så tag et billede af scorekortet, når I er færdige. Appen læser dine slag, du tjekker tallene og gemmer runden." data-en="With Score Live you can see the standings from hole to hole. If you would rather write on paper, take a photo of the scorecard when you are done. The app reads your strokes, you check the numbers and save the round.">Med Score Live kan I se stillingen fra hul til hul. Vil I hellere skrive på papir, så tag et billede af scorekortet, når I er færdige. Appen læser dine slag, du tjekker tallene og gemmer runden.</p>
+    </div>
+    <div class="lp-moment__visual lp-moment__visual--pp">
+      <figure class="lp-float lp-float--fade lp-pp__live">
+          <span class="lp-float__in"><img loading="lazy" decoding="async" src="images/lp-pp-hul.webp" width="1290" height="1990" alt="Score Live in Golfsocial on hole 7 with the strokes for four friends" /></span>
+        </figure>
+      <figure class="lp-float lp-float--near lp-pp__cam">
+          <span class="lp-float__in"><img loading="lazy" decoding="async" src="images/lp-scan-kamera.webp" width="1206" height="2390" alt="The scorecard scanner in Golfsocial, with a paper scorecard held inside the frame" /></span>
+        </figure>
+    </div>
+  </section>
+
+  <!-- ════════════════════ 6 · THE GROUP : the paper plane ════════════════════ -->
+  <section class="lp-group">
+    <div class="lp-moment__text">
+      <h2 class="lp-moment__title" data-da="Aftal næste lørdag i gruppen" data-en="Plan next Saturday in the group">Aftal næste lørdag i gruppen</h2>
+      <p class="lp-moment__p" data-da="Runden kommer i feedet, hvor vennerne kan reagere og kommentere. Dem, du har ført score for, får besked og kan dele deres egen runde. Lav en gruppe til de faste, så ligger aftalerne og runderne samme sted." data-en="The round lands in the feed, where your friends can react and comment. The ones you kept score for get a notification and can share their own round. Make a group for the regulars, and plans and rounds are in the same place.">Runden kommer i feedet, hvor vennerne kan reagere og kommentere. Dem, du har ført score for, får besked og kan dele deres egen runde. Lav en gruppe til de faste, så ligger aftalerne og runderne samme sted.</p>
+    </div>
+    <div class="lp-group__visual">
+      <figure class="lp-float lp-float--fade lp-group__feed">
+          <span class="lp-float__in"><img loading="lazy" decoding="async" src="images/lp-venner-gruppe.webp" width="1290" height="2900" alt="A group in Golfsocial where a friend asks who is up for a round on Saturday morning" /></span>
+        </figure>
+    </div>
+  </section>
+
+  <!-- ════════════════════ 5 · PROOF : a photo, and the one number ════════════════════ -->
+  <section class="lp-proof">
+    <figure class="lp-proof__photo">
+      <img loading="lazy" decoding="async" src="images/lp-scan-foto.webp" width="1400" height="1750" alt="A golfer watching an approach shot over water, with autumn trees behind the green" />
+    </figure>
+    <div class="lp-proof__text">
+      <h2 class="lp-proof__title" data-da="Omkring 600 golfere har logget næsten 800 runder i Golfsocial." data-en="About 600 golfers have logged almost 800 rounds in Golfsocial.">Omkring 600 golfere har logget næsten 800 runder i Golfsocial.</h2>
+      <p class="lp-proof__p" data-da="Det er gratis at spille med vennerne, også uden handicap." data-en="It is free to play with your friends, also without a handicap.">Det er gratis at spille med vennerne, også uden handicap.</p>
+      <div class="lp-proof__cta">
+        <a class="lp-pill" href="/hent?c=web_pay_and_play"><span data-da="Hent Golfsocial" data-en="Get Golfsocial">Hent Golfsocial</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="lp-link" href="https://apps.apple.com/app/apple-store/id6743446900?pt=125766814&ct=web_pay_and_play&mt=8" target="_blank" rel="noopener" data-da="Hent i App Store" data-en="Get it on the App Store">Hent i App Store</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════ 6 · QUESTIONS AND ANSWERS (the v12 FAQ block) ════════════════════ -->
+  <section class="faq" id="faq">
+    <div class="faq__head">
+      <h2 class="faq__title" data-da="Spørgsmål og svar" data-en="Questions and answers">Spørgsmål og svar</h2>
+    </div>
+    <div class="faq__list">
+      <details class="faq__item">
+        <summary class="faq__q"><span class="faq__q-text" data-da="Hvad er pay and play i golf?" data-en="What is pay and play in golf?">Hvad er pay and play i golf?</span><svg class="faq__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5l7 7 7-7"/></svg></summary>
+        <p class="faq__a" data-da="Du betaler for runden og spiller uden at være medlem af en klub. Mange pay and play-baner har 9 huller eller er par 3-baner. Kravene er forskellige, så tjek banens side, før I tager afsted." data-en="You pay for the round and play without being a member of a club. Many pay and play courses have 9 holes or are par 3 courses. The requirements differ, so check the course’s website before you go.">Du betaler for runden og spiller uden at være medlem af en klub. Mange pay and play-baner har 9 huller eller er par 3-baner. Kravene er forskellige, så tjek banens side, før I tager afsted.</p>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q"><span class="faq__q-text" data-da="Skal man have handicap for at bruge Golfsocial?" data-en="Do you need a handicap to use Golfsocial?">Skal man have handicap for at bruge Golfsocial?</span><svg class="faq__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5l7 7 7-7"/></svg></summary>
+        <p class="faq__a" data-da="Nej. Vælg Pay &amp; Play, når du opretter dig, så spiller du uden handicap og uden at forbinde til DGU." data-en="No. Choose Pay &amp; Play when you sign up, and you play without a handicap and without connecting to the DGU.">Nej. Vælg Pay &amp; Play, når du opretter dig, så spiller du uden handicap og uden at forbinde til DGU.</p>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q"><span class="faq__q-text" data-da="Hvad er givne slag i golf?" data-en="What are strokes given in golf?">Hvad er givne slag i golf?</span><svg class="faq__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5l7 7 7-7"/></svg></summary>
+        <p class="faq__a" data-da="Slag, som en spiller får trukket fra sin score, så spillere på forskelligt niveau kan spille lige op. Får du 6 slag og går rundt i 36, er dit resultat 30. I appen hedder det Slag ift. par." data-en="Strokes taken off a player’s score, so players of different levels can compete evenly. If you are given 6 strokes and go round in 36, your result is 30. In the app it is called Slag ift. par.">Slag, som en spiller får trukket fra sin score, så spillere på forskelligt niveau kan spille lige op. Får du 6 slag og går rundt i 36, er dit resultat 30. I appen hedder det Slag ift. par.</p>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q"><span class="faq__q-text" data-da="Hvor mange slag skal vi give hinanden på 9 huller?" data-en="How many strokes should we give each other over 9 holes?">Hvor mange slag skal vi give hinanden på 9 huller?</span><svg class="faq__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5l7 7 7-7"/></svg></summary>
+        <p class="faq__a" data-da="Se på jeres seneste runder på samme bane. Går den ene normalt rundt i 32 og den anden i 38, er 6 slag et godt sted at starte. Ret tallet næste gang, hvis den samme vinder hver lørdag." data-en="Look at your latest rounds on the same course. If one of you normally goes round in 32 and the other in 38, 6 strokes is a good place to start. Adjust the number next time if the same person wins every Saturday.">Se på jeres seneste runder på samme bane. Går den ene normalt rundt i 32 og den anden i 38, er 6 slag et godt sted at starte. Ret tallet næste gang, hvis den samme vinder hver lørdag.</p>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q"><span class="faq__q-text" data-da="Skal alle have appen?" data-en="Does everyone need the app?">Skal alle have appen?</span><svg class="faq__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5l7 7 7-7"/></svg></summary>
+        <p class="faq__a" data-da="Ja, dem du tilføjer til runden, skal have en profil og være venner med dig i appen. Det er nok, at én taster scoren for alle fire." data-en="Yes, the players you add need a profile and must be friends with you in the app. It is enough that one of you enters the score for all four.">Ja, dem du tilføjer til runden, skal have en profil og være venner med dig i appen. Det er nok, at én taster scoren for alle fire.</p>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q"><span class="faq__q-text" data-da="Hvad hvis vi har et DGU-handicap?" data-en="What if we have a DGU handicap?">Hvad hvis vi har et DGU-handicap?</span><svg class="faq__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5l7 7 7-7"/></svg></summary>
+        <p class="faq__a" data-da="Er du forbundet til DGU, regner Score Live med jeres handicap i stedet for givne slag, og I kan spille stableford eller slagspil." data-en="If you are connected to the DGU, Score Live uses your handicaps instead of strokes given, and you can play Stableford or stroke play.">Er du forbundet til DGU, regner Score Live med jeres handicap i stedet for givne slag, og I kan spille stableford eller slagspil.</p>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q"><span class="faq__q-text" data-da="Hvad koster det?" data-en="What does it cost?">Hvad koster det?</span><svg class="faq__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5l7 7 7-7"/></svg></summary>
+        <p class="faq__a" data-da="Golfsocial er gratis. I betaler kun banen for runden." data-en="Golfsocial is free. You only pay the course for the round.">Golfsocial er gratis. I betaler kun banen for runden.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ════════════════════ 7 · READ NEXT ════════════════════ -->
+  <nav class="lp-related" aria-label="Læs også">
+    <p class="lp-related__label" data-da="Læs også" data-en="Read next">Læs også</p>
+    <ul>
+      <li><a href="/golf-uden-medlemskab" data-da="Golf uden medlemskab: sådan kommer du i gang" data-en="Golf without membership: how to start">Golf uden medlemskab: sådan kommer du i gang</a></li>
+      <li><a href="/scan-dit-scorekort" data-da="Kan jeg scanne mit scorekort i stedet for at taste det?" data-en="Can I scan my scorecard instead of typing it in?">Kan jeg scanne mit scorekort i stedet for at taste det?</a></li>
+      <li><a href="/hvad-er-hulspil" data-da="Hvad er hulspil (matchplay) i golf?" data-en="What is match play in golf?">Hvad er hulspil (matchplay) i golf?</a></li>
+      <li><a href="/golf-spil-og-vaeddemaal" data-da="Golfspil og væddemål: skins, nassau og wolf" data-en="Golf games and bets: skins, nassau and wolf">Golfspil og væddemål: skins, nassau og wolf</a></li>
+      <li><a href="/log-dine-runder-fra-golfsimulatoren" data-da="Kan jeg logge mine runder fra golfsimulatoren?" data-en="Can I log my rounds from the golf simulator?">Kan jeg logge mine runder fra golfsimulatoren?</a></li>
+    </ul>
+  </nav>
+  </main>
+
+  <!-- ════════════════════ NEWSLETTER (reused from the homepage, do not edit) ════════════════════ -->
+  <section class="newsband">
+    <div class="news">
+      <img class="news__bg" src="images/news-bg.webp" alt="" />
+      <div class="news__inner">
+        <div class="news__text">
+          <h2 class="news__h" data-da="En hilsen fra banen." data-en="The occasional note from the course.">En hilsen fra banen.</h2>
+          <p class="news__sub" data-da="Ingen støj. Kun når vi har noget at fortælle." data-en="No noise. Only the occasional read.">Ingen støj. Kun når vi har noget at fortælle.</p>
+        </div>
+        <form class="news__form" data-ml-form="165875690760046481" novalidate>
+          <input class="news__email" type="email" name="fields[email]" placeholder="you@email.com" data-da="dig@email.com" aria-label="Email address" required />
+          <button class="news__btn" type="submit" data-da="Tilmeld" data-en="Subscribe">Tilmeld</button>
+          <span class="news__confirm" aria-hidden="true">
+            <span class="news__confirm-check">
+              <svg viewBox="0 0 52 52" aria-hidden="true">
+                <circle class="news__confirm-circle" cx="26" cy="26" r="24" fill="none" />
+                <path class="news__confirm-tick" fill="none" d="M15 27 l7.5 7.5 L37.5 19" />
+              </svg>
+            </span>
+            <span class="news__confirm-text" data-da="Du er med. Vi ses på banen." data-en="You’re in. See you on the course.">Du er med. Vi ses på banen.</span>
+          </span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════ DOWNLOAD CTA + FOOTER (do not edit) ════════════════════ -->
+  <footer class="foot">
+    <hr class="foot__rule" />
+    <div class="foot__cta">
+      <h2 class="foot__headline" data-da="Hent Golfsocial. Fordi gode venner aldrig lader venner golfe i stilhed." data-en="Download Golfsocial. Because good friends never let friends golf in silence.">Hent Golfsocial. Fordi gode venner aldrig lader venner golfe i stilhed.</h2>
+      <div class="badges foot__badges">
+        <a href="https://apps.apple.com/app/apple-store/id6743446900?pt=125766814&ct=web_download&mt=8" target="_blank" rel="noopener" class="badge" aria-label="Download on the App Store">
+          <svg viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="120" height="40" rx="7" fill="#16221F"/><g fill="#FCFBF8"><path d="M26.04 19.95c-.02-2.05.92-3.6 2.81-4.74-1.06-1.51-2.66-2.34-4.76-2.5-1.99-.16-4.17 1.16-4.97 1.16-.84 0-2.77-1.1-4.29-1.1-3.12.05-6.45 2.49-6.45 7.44 0 1.47.27 2.99.81 4.57.72 2.07 3.32 7.13 6.03 7.05 1.42-.04 2.42-1.01 4.26-1.01 1.79 0 2.71 1.01 4.29 1.01 2.73-.04 5.08-4.64 5.77-6.71-3.66-1.72-3.5-5.05-3.5-5.17zm-3.17-9.22c1.53-1.82 1.39-3.48 1.35-4.07-1.36.08-2.93.92-3.83 1.97-.98 1.11-1.56 2.49-1.44 4.04 1.47.11 2.81-.64 3.92-1.94z"/><text x="38" y="16" font-family="Helvetica,Arial,sans-serif" font-size="7" font-weight="400" letter-spacing="0.2">Download on the</text><text x="38" y="30" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="-0.3">App Store</text></g></svg>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.golfsocialapp.production&referrer=utm_source%3Dgolfsocial.club%26utm_medium%3Dwebsite%26utm_campaign%3Dweb_download" target="_blank" rel="noopener" class="badge" aria-label="Get it on Google Play">
+          <svg viewBox="0 0 135 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="135" height="40" rx="7" fill="#16221F"/><g transform="translate(10,9)"><path d="M1.5 0.6 L17.8 11.5 L1.5 22.4 Z" fill="#FCFBF8"/></g><g fill="#FCFBF8"><text x="36" y="16" font-family="Helvetica,Arial,sans-serif" font-size="7" font-weight="400" letter-spacing="0.4">Get it on</text><text x="36" y="30" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="-0.3">Google Play</text></g></svg>
+        </a>
+      </div>
+    </div>
+    <div class="foot__bar">
+      <div class="foot__left">
+        <nav class="foot__links" aria-label="Footer">
+          <a href="https://instagram.com/golfsocial_club" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.facebook.com/1107518079119264" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.linkedin.com/company/golfsocial" target="_blank" rel="noopener">Linkedin</a>
+          <a href="https://x.com/golfsocialclub" target="_blank" rel="noopener">x.com</a>
+          <a href="mailto:hello@golfsocial.club" data-da="Kontakt" data-en="Contact">Kontakt</a>
+          <a href="/privacy-policy" data-da="Privatlivspolitik" data-en="Privacy Policy">Privatlivspolitik</a>
+        </nav>
+        <p class="foot__copy" data-da="© 2026 Golfsocial. Alle rettigheder forbeholdes." data-en="© 2026 Golfsocial. All rights reserved.">© 2026 Golfsocial. Alle rettigheder forbeholdes.</p>
+      </div>
+      <p class="foot__made" data-da="Bygget og designet i København" data-en="Built and designed in Copenhagen">Bygget og designet i København</p>
+    </div>
+  </footer>
+
+  <script src="article.js?v=5"></script>
+</body>
+</html>

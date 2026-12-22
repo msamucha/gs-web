@@ -1162,3 +1162,19 @@
   .lp-cam__scene { transform: none; filter: none; }
   .lp-pill, .lp-pill svg { transition: none; }
 }
+
+/* ════════════════════ PAGE : pay and play ════════════════════ */
+.lp-stage--sum .lp-bill { top: 4rem; width: 34rem; }
+.lp-stage--sum .lp-bill dl div:not(.lp-bill__sum) { flex-direction: row; }
+.lp-moment__visual--pp { height: 74rem; }
+.lp-pp__live { top: 0; right: 0; width: 40rem; height: 62rem; --lp-fade: 62%; }
+.lp-pp__cam { top: 12rem; left: 0; width: 30rem; }
+.lp-pp__cam .lp-float__in { border-radius: 3rem; background: #101312; }
+@media (max-width: 600px) {
+  .lp-stage--sum .lp-bill { top: 0; width: 25rem; }
+  .lp-stage--sum .lp-photo { top: 6rem; height: 50rem; }
+  .lp-moment__visual--pp { height: 52rem; }
+  .lp-pp__live { width: 26rem; height: 41rem; }
+  .lp-pp__cam { top: 9rem; width: 20rem; }
+  .lp-pp__cam .lp-float__in { border-radius: 2.2rem; }
+}
