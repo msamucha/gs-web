@@ -46,10 +46,8 @@
   position: absolute;
   top: calc(100% + 1.2rem);
   right: 0;
-  display: grid;
-  grid-template-columns: repeat(3, auto);
-  gap: 2.4rem;
-  padding: 3rem 2.4rem 2.4rem;
+  width: 60rem;
+  padding: 1.6rem;
   border-radius: 2.6rem;
   background: var(--white);
   box-shadow: 0 3rem 7rem rgba(16, 36, 31, 0.16), 0 0.4rem 1.4rem rgba(16, 36, 31, 0.07);
@@ -61,11 +59,9 @@
 /* keeps the panel open while the pointer crosses the gap */
 .nav__panel::before { content: ""; position: absolute; left: 0; right: 0; top: -1.4rem; height: 1.4rem; }
 .nav__group.is-open .nav__panel { visibility: visible; opacity: 1; transform: none; transition-delay: 0s; }
-/* text only, in three groups; an arrow slides in on the one you point at */
-.nav__col { min-width: 25rem; }
-.nav__head { padding: 0 1.4rem; margin-bottom: 0.8rem; font-size: 1.5rem; line-height: 2rem; color: #5b6562; }
-.nav__list { list-style: none; }
-.nav__item { display: flex; align-items: center; justify-content: space-between; gap: 1.6rem; padding: 1.1rem 1.4rem; border-radius: 1.2rem; white-space: nowrap; transition: background-color 0.18s var(--ease); }
+/* text only; an arrow slides in on the one you point at */
+.nav__list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; }
+.nav__item { display: flex; align-items: center; justify-content: space-between; gap: 1.6rem; padding: 1.4rem 1.6rem; border-radius: 1.4rem; white-space: nowrap; transition: background-color 0.18s var(--ease); }
 .nav__name { font-weight: 500; font-size: 2.1rem; line-height: 2.8rem; letter-spacing: -0.05rem; color: var(--black); }
 .nav__item svg { flex: none; width: 1.9rem; height: 1.9rem; fill: none; stroke: var(--accent); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; opacity: 0; transform: translateX(-0.8rem); transition: opacity 0.18s var(--ease), transform 0.28s var(--ease-out); }
 .nav__item:hover, .nav__item:focus-visible, .nav__item[aria-current] { background: #f0f4f1; }
@@ -110,13 +106,11 @@
   .nav.is-open .nav__body { visibility: visible; opacity: 1; transform: none; transition-delay: 0s; }
   .nav__link { padding: 1.3rem 1.4rem; font-size: 2rem; }
   .nav__body > .nav__link { border-top: 0.1rem solid rgba(0, 0, 0, 0.09); }
-  /* on a phone: the same three groups under each other */
+  /* on a phone: the names under each other */
   .nav { position: static; }
   .nav__group > .nav__link { display: none; }
-  .nav__panel { display: block; position: static; padding: 0.4rem 0 1rem; border-radius: 0; box-shadow: none; visibility: inherit; opacity: 1; transform: none; transition: none; }
-  .nav__col { min-width: 0; }
-  .nav__col + .nav__col { margin-top: 1.4rem; }
-  .nav__head { margin-bottom: 0.2rem; font-size: 1.4rem; }
+  .nav__panel { position: static; width: auto; padding: 0 0 1rem; border-radius: 0; box-shadow: none; visibility: inherit; opacity: 1; transform: none; transition: none; }
+  .nav__list { grid-template-columns: 1fr; gap: 0; }
   .nav__item { padding: 0.8rem 1.4rem; }
   .nav__name { font-size: 2rem; line-height: 2.6rem; }
 }
